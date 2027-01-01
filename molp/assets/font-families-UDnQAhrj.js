@@ -1,0 +1,1 @@
+var e=`Marcellus, Georgia, serif`,t=`'Hanken Grotesk', system-ui, sans-serif`;export{t as n,e as t};

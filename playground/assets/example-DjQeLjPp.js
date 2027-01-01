@@ -1,0 +1,1 @@
+var e={name:`Pause and Slow Motion`,description:`A ticker with its own pause and speed controls. The game's model and views get the game's time, scaled or stopped, while the menu runs in real time. Neither the game's model nor its views know.`,stillMs:2e3};export{e as example};

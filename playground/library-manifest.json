@@ -1,0 +1,5367 @@
+{
+  "../../../node_modules/@pixi/3d/dist/core/gl/init.mjs": {
+    "file": "assets/init-B2QwkdNq.js",
+    "name": "init",
+    "src": "../../../node_modules/@pixi/3d/dist/core/gl/init.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_CubeTexture-CSLRQbVN.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_View3DGlobalData-D-kNqaVn.js",
+      "_generateGroupMap-Spw48JVF.js"
+    ]
+  },
+  "../../../node_modules/@pixi/3d/dist/core/gpu/init.mjs": {
+    "file": "assets/init-D4LurwRX.js",
+    "name": "init",
+    "src": "../../../node_modules/@pixi/3d/dist/core/gpu/init.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_CubeTexture-CSLRQbVN.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_CullResults-LN48El7N.js",
+      "_emptyBufferResource-DaCu_6QG.js",
+      "_View3DGlobalData-D-kNqaVn.js",
+      "_collectAttributes-Caz-1XRl.js"
+    ]
+  },
+  "../../../node_modules/@pixi/3d/node_modules/meshoptimizer/meshopt_decoder.mjs": {
+    "file": "assets/meshopt_decoder-4Ef-c7zw.js",
+    "name": "meshopt_decoder",
+    "src": "../../../node_modules/@pixi/3d/node_modules/meshoptimizer/meshopt_decoder.mjs",
+    "isDynamicEntry": true
+  },
+  "../../../node_modules/pixi.js/lib/environment-browser/browserAll.mjs": {
+    "file": "assets/browserAll-C_S41bZ_.js",
+    "name": "browserAll",
+    "src": "../../../node_modules/pixi.js/lib/environment-browser/browserAll.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_init-lxKJYqpY.js",
+      "_FederatedEventTarget-Drq2mCaq.js",
+      "_EventSystem-CxE_5sgC.js",
+      "_init-DUZAoRhM.js"
+    ]
+  },
+  "../../../node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs": {
+    "file": "assets/webworkerAll-BFRwqw7Q.js",
+    "name": "webworkerAll",
+    "src": "../../../node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_init-lxKJYqpY.js",
+      "_init-DUZAoRhM.js"
+    ]
+  },
+  "../../../node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs": {
+    "file": "assets/CanvasRenderer-Brl9YfXz.js",
+    "name": "CanvasRenderer",
+    "src": "../../../node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CanvasRenderer-cA48iVI4.js"
+    ]
+  },
+  "../../../node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs": {
+    "file": "assets/WebGLRenderer-BiWRwp2T.js",
+    "name": "WebGLRenderer",
+    "src": "../../../node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_WebGLRenderer-CeiNeST0.js"
+    ]
+  },
+  "../../../node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs": {
+    "file": "assets/WebGPURenderer-CpvtT3FL.js",
+    "name": "WebGPURenderer",
+    "src": "../../../node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_WebGPURenderer-B4ZMD4Nd.js"
+    ]
+  },
+  "../../../node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs": {
+    "file": "assets/BitmapFont-Bp-hiWY6.js",
+    "name": "BitmapFont",
+    "src": "../../../node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_BitmapFont-oLLugKSY.js"
+    ]
+  },
+  "_Application-D_X3Tm65.js": {
+    "file": "assets/Application-D_X3Tm65.js",
+    "name": "Application",
+    "imports": [
+      "_preload-helper-tZzZua0T.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_RenderTargetSystem-CoBXTmhc.js"
+    ],
+    "dynamicImports": [
+      "../../../node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs",
+      "../../../node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs",
+      "../../../node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs"
+    ]
+  },
+  "_Assets-C1rJTnvj.js": {
+    "file": "assets/Assets-C1rJTnvj.js",
+    "name": "Assets",
+    "imports": [
+      "_preload-helper-tZzZua0T.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_init-lxKJYqpY.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_Cache-w3bW1tQt.js",
+      "_GraphicsContext-8HA1HwpX.js",
+      "_checkExtension-DiQlbGDf.js"
+    ],
+    "dynamicImports": [
+      "../../../node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs"
+    ]
+  },
+  "_BitmapFont-oLLugKSY.js": {
+    "file": "assets/BitmapFont-oLLugKSY.js",
+    "name": "BitmapFont",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_Cache-w3bW1tQt.js",
+      "_GraphicsContext-8HA1HwpX.js"
+    ]
+  },
+  "_Cache-w3bW1tQt.js": {
+    "file": "assets/Cache-w3bW1tQt.js",
+    "name": "Cache",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_CanvasPool-wlhS9d2C.js": {
+    "file": "assets/CanvasPool-wlhS9d2C.js",
+    "name": "CanvasPool",
+    "imports": [
+      "_rolldown-runtime-CbXtAM7H.js"
+    ]
+  },
+  "_CanvasRenderer-cA48iVI4.js": {
+    "file": "assets/CanvasRenderer-cA48iVI4.js",
+    "name": "CanvasRenderer",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GraphicsContext-8HA1HwpX.js",
+      "_GCManagedHash-CT7B3ePi.js"
+    ]
+  },
+  "_CompressedSource-Bd_R6S4y.js": {
+    "file": "assets/CompressedSource-Bd_R6S4y.js",
+    "name": "CompressedSource",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_CubeTexture-CSLRQbVN.js": {
+    "file": "assets/CubeTexture-CSLRQbVN.js",
+    "name": "CubeTexture",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Cache-w3bW1tQt.js"
+    ]
+  },
+  "_CullResults-LN48El7N.js": {
+    "file": "assets/CullResults-LN48El7N.js",
+    "name": "CullResults",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_toneMappingBits-CwUj-GZt.js"
+    ]
+  },
+  "_EventSystem-CxE_5sgC.js": {
+    "file": "assets/EventSystem-CxE_5sgC.js",
+    "name": "EventSystem",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js"
+    ]
+  },
+  "_FederatedEventTarget-Drq2mCaq.js": {
+    "file": "assets/FederatedEventTarget-Drq2mCaq.js",
+    "name": "FederatedEventTarget",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_EventSystem-CxE_5sgC.js",
+      "_isMobile-CDZeHBYg.js"
+    ]
+  },
+  "_Filter-Dq7JuSJs.js": {
+    "file": "assets/Filter-Dq7JuSJs.js",
+    "name": "Filter",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_FilterSystem-wkqO2kse.js": {
+    "file": "assets/FilterSystem-wkqO2kse.js",
+    "name": "FilterSystem",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_getPo2TextureFromSource-YXhVb2zS.js"
+    ]
+  },
+  "_GCManagedHash-CT7B3ePi.js": {
+    "file": "assets/GCManagedHash-CT7B3ePi.js",
+    "name": "GCManagedHash",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_GraphicsContext-8HA1HwpX.js": {
+    "file": "assets/GraphicsContext-8HA1HwpX.js",
+    "name": "GraphicsContext",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getTextureBatchBindGroup-DXKSMZLb.js"
+    ]
+  },
+  "_NineSliceSprite-T7DeprZ9.js": {
+    "file": "assets/NineSliceSprite-T7DeprZ9.js",
+    "name": "NineSliceSprite",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_Cache-w3bW1tQt.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getPo2TextureFromSource-YXhVb2zS.js",
+      "_CanvasRenderer-cA48iVI4.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_BitmapFont-oLLugKSY.js",
+      "_WebGLRenderer-CeiNeST0.js"
+    ]
+  },
+  "_ParticleContainer3D-CvtnnsY9.js": {
+    "file": "assets/ParticleContainer3D-CvtnnsY9.js",
+    "name": "ParticleContainer3D",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_createIndicesForQuads-Cb_DzEFy.js",
+      "_dist-CTPyg2bR.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_collectAttributes-Caz-1XRl.js"
+    ]
+  },
+  "_RenderTargetSystem-CoBXTmhc.js": {
+    "file": "assets/RenderTargetSystem-CoBXTmhc.js",
+    "name": "RenderTargetSystem",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_GCManagedHash-CT7B3ePi.js"
+    ]
+  },
+  "_View3DGlobalData-D-kNqaVn.js": {
+    "file": "assets/View3DGlobalData-D-kNqaVn.js",
+    "name": "View3DGlobalData",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_isMobile-CDZeHBYg.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_WebGLRenderer-CeiNeST0.js",
+      "_toneMappingBits-CwUj-GZt.js"
+    ]
+  },
+  "_WebGLRenderer-CeiNeST0.js": {
+    "file": "assets/WebGLRenderer-CeiNeST0.js",
+    "name": "WebGLRenderer",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getTexelRangeRects-DFZEYX7C.js"
+    ]
+  },
+  "_WebGPURenderer-B4ZMD4Nd.js": {
+    "file": "assets/WebGPURenderer-B4ZMD4Nd.js",
+    "name": "WebGPURenderer",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getTextureBatchBindGroup-DXKSMZLb.js",
+      "_getTexelRangeRects-DFZEYX7C.js"
+    ]
+  },
+  "_advance-time-DdvgJp0x.js": {
+    "file": "assets/advance-time-DdvgJp0x.js",
+    "name": "advance-time",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js"
+    ]
+  },
+  "_audio80-qmnkqF6A.js": {
+    "file": "assets/audio80-qmnkqF6A.js",
+    "name": "audio80",
+    "assets": [
+      "assets/audio80-processor-DJS4eQYx.js"
+    ]
+  },
+  "_ball-model-B2MYbwn5.js": {
+    "file": "assets/ball-model-B2MYbwn5.js",
+    "name": "ball-model"
+  },
+  "_ball-model-DhJWScfJ.js": {
+    "file": "assets/ball-model-DhJWScfJ.js",
+    "name": "ball-model"
+  },
+  "_ball-view-BZ3Tri22.js": {
+    "file": "assets/ball-view-BZ3Tri22.js",
+    "name": "ball-view"
+  },
+  "_ball-view-Bu8Fc6SB.js": {
+    "file": "assets/ball-view-Bu8Fc6SB.js",
+    "name": "ball-view"
+  },
+  "_canvasUtils-BVSfkzet.js": {
+    "file": "assets/canvasUtils-BVSfkzet.js",
+    "name": "canvasUtils",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_checkExtension-DiQlbGDf.js": {
+    "file": "assets/checkExtension-DiQlbGDf.js",
+    "name": "checkExtension",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_init-lxKJYqpY.js"
+    ]
+  },
+  "_clock-model-CdPmRc4K.js": {
+    "file": "assets/clock-model-CdPmRc4K.js",
+    "name": "clock-model"
+  },
+  "_clock-view-vOAcx3XJ.js": {
+    "file": "assets/clock-view-vOAcx3XJ.js",
+    "name": "clock-view"
+  },
+  "_collectAttributes-Caz-1XRl.js": {
+    "file": "assets/collectAttributes-Caz-1XRl.js",
+    "name": "collectAttributes",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js"
+    ]
+  },
+  "_container-mixin-BuCt7AYz.js": {
+    "file": "assets/container-mixin-BuCt7AYz.js",
+    "name": "container-mixin",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js"
+    ]
+  },
+  "_create-jsx-DgO0H5Yy.js": {
+    "file": "assets/create-jsx-DgO0H5Yy.js",
+    "name": "create-jsx",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js"
+    ]
+  },
+  "_createIndicesForQuads-Cb_DzEFy.js": {
+    "file": "assets/createIndicesForQuads-Cb_DzEFy.js",
+    "name": "createIndicesForQuads"
+  },
+  "_destroy-registry-DT8d0gkf.js": {
+    "file": "assets/destroy-registry-DT8d0gkf.js",
+    "name": "destroy-registry",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js"
+    ]
+  },
+  "_dist-CTPyg2bR.js": {
+    "file": "assets/dist-CTPyg2bR.js",
+    "name": "dist",
+    "imports": [
+      "_preload-helper-tZzZua0T.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_init-lxKJYqpY.js",
+      "_EventSystem-CxE_5sgC.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_checkExtension-DiQlbGDf.js",
+      "_CompressedSource-Bd_R6S4y.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_WebGLRenderer-CeiNeST0.js",
+      "_CubeTexture-CSLRQbVN.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_CullResults-LN48El7N.js"
+    ],
+    "dynamicImports": [
+      "../../../node_modules/@pixi/3d/node_modules/meshoptimizer/meshopt_decoder.mjs",
+      "../../../node_modules/@pixi/3d/dist/core/gl/init.mjs",
+      "../../../node_modules/@pixi/3d/dist/core/gpu/init.mjs"
+    ]
+  },
+  "_editor-BdOBNszF.js": {
+    "file": "assets/editor-BdOBNszF.js",
+    "name": "editor",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_performance-history-BH5cRDsL.js",
+      "_reaction-Bfs79Xnn.js",
+      "_element-mixin-BrzGn-nE.js",
+      "_src-B1VN_dYR.js",
+      "_example-D86fZ1_J.js",
+      "_main-wJJI_TJX.js",
+      "_ball-model-B2MYbwn5.js",
+      "_models-CAY9lgDL.js",
+      "_ball-view-BZ3Tri22.js",
+      "_views-D6by-OVM.js",
+      "_example-DyXeY_vl.js",
+      "_main-DFz56Vjb.js",
+      "_ball-model-DhJWScfJ.js",
+      "_models-BjjJNjJk.js",
+      "_ball-view-Bu8Fc6SB.js",
+      "_views-DWk9FAfq.js",
+      "_example-Bo4Rke50.js",
+      "_main-BEtNrIeq.js",
+      "_clock-model-CdPmRc4K.js",
+      "_models-BH_ZRvfD.js",
+      "_clock-view-vOAcx3XJ.js",
+      "_views-CT94UDJI.js",
+      "_example-BDZR5_ET.js",
+      "_main-DU5a3OIa.js",
+      "_models-CgvzB1kR.js",
+      "_timer-model-Dy7aO0b1.js",
+      "_views-fBqDrrCa.js",
+      "_timer-view-Cch2p-9M.js",
+      "_example-MZ_Pt1wI.js",
+      "_main-Bnfe6IXY.js",
+      "_models-BU0fDqhR.js",
+      "_sprite-model-CukxSN8k.js",
+      "_views-BybSqlov.js",
+      "_sprite-view-D-i78zGH.js",
+      "_example-D-kkNoEN.js",
+      "_main-8iMpfNKj.js",
+      "_frenzy-model-U9EnDI7q.js",
+      "_models-wvwScVeQ.js",
+      "_frenzy-view-6_A7Sq8-.js",
+      "_views-BmBmM3GH.js",
+      "_example-CJW1HG_5.js",
+      "_main-Dn6inU_Q.js",
+      "_models-58Bg4CNy.js",
+      "_traffic-light-model-CMPlh1IY.js",
+      "_views-D9eSiqRZ.js",
+      "_traffic-light-view-Cp7kfmGf.js",
+      "_example-DBxFIE0y.js",
+      "_main-BqYgVnoE.js",
+      "_models-DH3FZ_oU.js",
+      "_traffic-light-model-MjBNX68K.js",
+      "_views-B0ZqK-qC.js",
+      "_light-view-D-0QArG0.js",
+      "_traffic-light-view-DQBW_iFg.js",
+      "_example-DbUN7Gzd.js",
+      "_example-BWZpYy9-.js",
+      "_example-DHYptu3Q.js",
+      "_example-BvOijASx.js",
+      "_example-wPP87SqC.js",
+      "_example-D697EPJJ.js",
+      "_example-DIISOtGV.js",
+      "_example-BzO0htRA.js",
+      "_palettes-DHRVsLSX.js"
+    ]
+  },
+  "_element-mixin-BrzGn-nE.js": {
+    "file": "assets/element-mixin-BrzGn-nE.js",
+    "name": "element-mixin",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_destroy-registry-DT8d0gkf.js"
+    ]
+  },
+  "_emptyBufferResource-DaCu_6QG.js": {
+    "file": "assets/emptyBufferResource-DaCu_6QG.js",
+    "name": "emptyBufferResource",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_toneMappingBits-CwUj-GZt.js"
+    ]
+  },
+  "_estimate-frame-budget-ms-BsMStc77.js": {
+    "file": "assets/estimate-frame-budget-ms-BsMStc77.js",
+    "name": "estimate-frame-budget-ms"
+  },
+  "_example-BDZR5_ET.js": {
+    "file": "assets/example-BDZR5_ET.js",
+    "name": "example"
+  },
+  "_example-BWZpYy9-.js": {
+    "file": "assets/example-BWZpYy9-.js",
+    "name": "example"
+  },
+  "_example-Bo4Rke50.js": {
+    "file": "assets/example-Bo4Rke50.js",
+    "name": "example"
+  },
+  "_example-BvOijASx.js": {
+    "file": "assets/example-BvOijASx.js",
+    "name": "example"
+  },
+  "_example-BzO0htRA.js": {
+    "file": "assets/example-BzO0htRA.js",
+    "name": "example"
+  },
+  "_example-CJW1HG_5.js": {
+    "file": "assets/example-CJW1HG_5.js",
+    "name": "example"
+  },
+  "_example-D-kkNoEN.js": {
+    "file": "assets/example-D-kkNoEN.js",
+    "name": "example"
+  },
+  "_example-D697EPJJ.js": {
+    "file": "assets/example-D697EPJJ.js",
+    "name": "example"
+  },
+  "_example-D86fZ1_J.js": {
+    "file": "assets/example-D86fZ1_J.js",
+    "name": "example"
+  },
+  "_example-DBxFIE0y.js": {
+    "file": "assets/example-DBxFIE0y.js",
+    "name": "example"
+  },
+  "_example-DHYptu3Q.js": {
+    "file": "assets/example-DHYptu3Q.js",
+    "name": "example"
+  },
+  "_example-DIISOtGV.js": {
+    "file": "assets/example-DIISOtGV.js",
+    "name": "example"
+  },
+  "_example-DbUN7Gzd.js": {
+    "file": "assets/example-DbUN7Gzd.js",
+    "name": "example"
+  },
+  "_example-DyXeY_vl.js": {
+    "file": "assets/example-DyXeY_vl.js",
+    "name": "example"
+  },
+  "_example-MZ_Pt1wI.js": {
+    "file": "assets/example-MZ_Pt1wI.js",
+    "name": "example"
+  },
+  "_example-wPP87SqC.js": {
+    "file": "assets/example-wPP87SqC.js",
+    "name": "example"
+  },
+  "_fit-to-window-B0avWw9Q.js": {
+    "file": "assets/fit-to-window-B0avWw9Q.js",
+    "name": "fit-to-window"
+  },
+  "_frenzy-model-U9EnDI7q.js": {
+    "file": "assets/frenzy-model-U9EnDI7q.js",
+    "name": "frenzy-model"
+  },
+  "_frenzy-view-6_A7Sq8-.js": {
+    "file": "assets/frenzy-view-6_A7Sq8-.js",
+    "name": "frenzy-view"
+  },
+  "_generateGroupMap-Spw48JVF.js": {
+    "file": "assets/generateGroupMap-Spw48JVF.js",
+    "name": "generateGroupMap",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_toneMappingBits-CwUj-GZt.js"
+    ]
+  },
+  "_getPo2TextureFromSource-YXhVb2zS.js": {
+    "file": "assets/getPo2TextureFromSource-YXhVb2zS.js",
+    "name": "getPo2TextureFromSource",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js"
+    ]
+  },
+  "_getTexelRangeRects-DFZEYX7C.js": {
+    "file": "assets/getTexelRangeRects-DFZEYX7C.js",
+    "name": "getTexelRangeRects",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GCManagedHash-CT7B3ePi.js"
+    ]
+  },
+  "_getTextureBatchBindGroup-DXKSMZLb.js": {
+    "file": "assets/getTextureBatchBindGroup-DXKSMZLb.js",
+    "name": "getTextureBatchBindGroup",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js"
+    ]
+  },
+  "_gpu-timer-BHtkuMnS.js": {
+    "file": "assets/gpu-timer-BHtkuMnS.js",
+    "name": "gpu-timer",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js"
+    ]
+  },
+  "_init-DUZAoRhM.js": {
+    "file": "assets/init-DUZAoRhM.js",
+    "name": "init",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_FilterSystem-wkqO2kse.js"
+    ]
+  },
+  "_init-lxKJYqpY.js": {
+    "file": "assets/init-lxKJYqpY.js",
+    "name": "init",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_Filter-Dq7JuSJs.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_Cache-w3bW1tQt.js"
+    ]
+  },
+  "_isMobile-CDZeHBYg.js": {
+    "file": "assets/isMobile-CDZeHBYg.js",
+    "name": "isMobile"
+  },
+  "_jsx-runtime-CBaKU1ov.js": {
+    "file": "assets/jsx-runtime-CBaKU1ov.js",
+    "name": "jsx-runtime",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_create-jsx-DgO0H5Yy.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_src--kNDSjod.js",
+      "_dist-CTPyg2bR.js",
+      "_toneMappingBits-CwUj-GZt.js"
+    ]
+  },
+  "_jsx-runtime-CLPuI3UL.js": {
+    "file": "assets/jsx-runtime-CLPuI3UL.js",
+    "name": "jsx-runtime",
+    "imports": [
+      "_create-jsx-DgO0H5Yy.js",
+      "_three.core-JA3UL7JN.js",
+      "_object3d-mixin-CPbby9wU.js"
+    ]
+  },
+  "_jsx-runtime-Cv3g_kzU.js": {
+    "file": "assets/jsx-runtime-Cv3g_kzU.js",
+    "name": "jsx-runtime",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_element-mixin-BrzGn-nE.js",
+      "_create-jsx-DgO0H5Yy.js"
+    ]
+  },
+  "_jsx-runtime-Hc1afPzX.js": {
+    "file": "assets/jsx-runtime-Hc1afPzX.js",
+    "name": "jsx-runtime",
+    "imports": [
+      "_create-jsx-DgO0H5Yy.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_CanvasRenderer-cA48iVI4.js",
+      "_NineSliceSprite-T7DeprZ9.js",
+      "_BitmapFont-oLLugKSY.js",
+      "_container-mixin-BuCt7AYz.js"
+    ]
+  },
+  "_lib-BB3USMDj.js": {
+    "file": "assets/lib-BB3USMDj.js",
+    "name": "lib",
+    "imports": [
+      "_preload-helper-tZzZua0T.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_init-lxKJYqpY.js"
+    ],
+    "dynamicImports": [
+      "../../../node_modules/pixi.js/lib/environment-browser/browserAll.mjs",
+      "../../../node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs"
+    ]
+  },
+  "_light-view-D-0QArG0.js": {
+    "file": "assets/light-view-D-0QArG0.js",
+    "name": "light-view"
+  },
+  "_list-Ble0l13-.js": {
+    "file": "assets/list-Ble0l13-.js",
+    "name": "list",
+    "imports": [
+      "_list-DDaTDbzn.js",
+      "_jsx-runtime-Cv3g_kzU.js"
+    ]
+  },
+  "_list-DDaTDbzn.js": {
+    "file": "assets/list-DDaTDbzn.js",
+    "name": "list",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js"
+    ]
+  },
+  "_main-8iMpfNKj.js": {
+    "file": "assets/main-8iMpfNKj.js",
+    "name": "main"
+  },
+  "_main-BEtNrIeq.js": {
+    "file": "assets/main-BEtNrIeq.js",
+    "name": "main"
+  },
+  "_main-Bnfe6IXY.js": {
+    "file": "assets/main-Bnfe6IXY.js",
+    "name": "main"
+  },
+  "_main-BqYgVnoE.js": {
+    "file": "assets/main-BqYgVnoE.js",
+    "name": "main"
+  },
+  "_main-DFz56Vjb.js": {
+    "file": "assets/main-DFz56Vjb.js",
+    "name": "main"
+  },
+  "_main-DU5a3OIa.js": {
+    "file": "assets/main-DU5a3OIa.js",
+    "name": "main"
+  },
+  "_main-Dn6inU_Q.js": {
+    "file": "assets/main-Dn6inU_Q.js",
+    "name": "main"
+  },
+  "_main-wJJI_TJX.js": {
+    "file": "assets/main-wJJI_TJX.js",
+    "name": "main"
+  },
+  "_models-58Bg4CNy.js": {
+    "file": "assets/models-58Bg4CNy.js",
+    "name": "models"
+  },
+  "_models-BH_ZRvfD.js": {
+    "file": "assets/models-BH_ZRvfD.js",
+    "name": "models"
+  },
+  "_models-BU0fDqhR.js": {
+    "file": "assets/models-BU0fDqhR.js",
+    "name": "models"
+  },
+  "_models-BjjJNjJk.js": {
+    "file": "assets/models-BjjJNjJk.js",
+    "name": "models"
+  },
+  "_models-CAY9lgDL.js": {
+    "file": "assets/models-CAY9lgDL.js",
+    "name": "models"
+  },
+  "_models-CgvzB1kR.js": {
+    "file": "assets/models-CgvzB1kR.js",
+    "name": "models"
+  },
+  "_models-DH3FZ_oU.js": {
+    "file": "assets/models-DH3FZ_oU.js",
+    "name": "models"
+  },
+  "_models-wvwScVeQ.js": {
+    "file": "assets/models-wvwScVeQ.js",
+    "name": "models"
+  },
+  "_object3d-mixin-CPbby9wU.js": {
+    "file": "assets/object3d-mixin-CPbby9wU.js",
+    "name": "object3d-mixin",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_destroy-registry-DT8d0gkf.js",
+      "_three.core-JA3UL7JN.js"
+    ]
+  },
+  "_palettes-DHRVsLSX.js": {
+    "file": "assets/palettes-DHRVsLSX.js",
+    "name": "palettes",
+    "imports": [
+      "_rolldown-runtime-CbXtAM7H.js",
+      "_reaction-Bfs79Xnn.js",
+      "_jsx-runtime-Cv3g_kzU.js",
+      "_list-Ble0l13-.js",
+      "_src-B1VN_dYR.js"
+    ]
+  },
+  "_perfmon-view-CvuxVj36.js": {
+    "file": "assets/perfmon-view-CvuxVj36.js",
+    "name": "perfmon-view",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_estimate-frame-budget-ms-BsMStc77.js",
+      "_performance-history-BH5cRDsL.js",
+      "_element-mixin-BrzGn-nE.js"
+    ]
+  },
+  "_performance-history-BH5cRDsL.js": {
+    "file": "assets/performance-history-BH5cRDsL.js",
+    "name": "performance-history"
+  },
+  "_performance-meter-CEjFePhO.js": {
+    "file": "assets/performance-meter-CEjFePhO.js",
+    "name": "performance-meter",
+    "imports": [
+      "_tick-counter-Dk_CX4Xz.js",
+      "_estimate-frame-budget-ms-BsMStc77.js",
+      "_performance-history-BH5cRDsL.js"
+    ]
+  },
+  "_playground-ByX2NOb4.js": {
+    "file": "assets/playground-ByX2NOb4.js",
+    "name": "playground",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_reaction-Bfs79Xnn.js",
+      "_element-mixin-BrzGn-nE.js",
+      "_jsx-runtime-Cv3g_kzU.js",
+      "_src-B1VN_dYR.js",
+      "_preload-helper-tZzZua0T.js",
+      "_palettes-DHRVsLSX.js"
+    ],
+    "dynamicImports": [
+      "book/banner-phases/example.ts?raw",
+      "book/banner-phases/main.ts?raw",
+      "book/banner-phases/models/banner-model.ts?raw",
+      "book/banner-phases/models/index.ts?raw",
+      "book/banner-phases/views/banner-view.ts?raw",
+      "book/banner-phases/views/button-view.ts?raw",
+      "book/banner-phases/views/index.ts?raw",
+      "book/banner-phases/views/phase-readout-view.ts?raw",
+      "book/big-step-skips-a-phase/data/durations.ts?raw",
+      "book/big-step-skips-a-phase/data/index.ts?raw",
+      "book/big-step-skips-a-phase/data/start-boards.ts?raw",
+      "book/big-step-skips-a-phase/example.ts?raw",
+      "book/big-step-skips-a-phase/main.ts?raw",
+      "book/big-step-skips-a-phase/models/board-model.ts?raw",
+      "book/big-step-skips-a-phase/models/index.ts?raw",
+      "book/big-step-skips-a-phase/models/swap-trial-model.ts?raw",
+      "book/big-step-skips-a-phase/views/board-view.ts?raw",
+      "book/big-step-skips-a-phase/views/index.ts?raw",
+      "book/big-step-skips-a-phase/views/lane-view.ts?raw",
+      "book/big-step-skips-a-phase/views/trial-view.ts?raw",
+      "book/bobbing-popup/example.ts?raw",
+      "book/bobbing-popup/main.ts?raw",
+      "book/bobbing-popup/models/index.ts?raw",
+      "book/bobbing-popup/models/popup-model.ts?raw",
+      "book/bobbing-popup/views/index.ts?raw",
+      "book/bobbing-popup/views/popup-view.ts?raw",
+      "book/bobbing-popup/views/stage-view.ts?raw",
+      "book/bullet-that-drifts/example.ts?raw",
+      "book/bullet-that-drifts/main.ts?raw",
+      "book/bullet-that-drifts/models/bullet-model.ts?raw",
+      "book/bullet-that-drifts/models/index.ts?raw",
+      "book/bullet-that-drifts/views/bullet-view.ts?raw",
+      "book/bullet-that-drifts/views/drifting-bullet-view.ts?raw",
+      "book/bullet-that-drifts/views/index.ts?raw",
+      "book/bullet-that-drifts/views/range-view.ts?raw",
+      "book/bullet-that-drifts/views/time-controls-view.ts?raw",
+      "book/bullet-view-poses/example.ts?raw",
+      "book/bullet-view-poses/main.ts?raw",
+      "book/bullet-view-poses/views/bullet-view.ts?raw",
+      "book/bullet-view-poses/views/index.ts?raw",
+      "book/bullet-view-poses/views/pose-view.ts?raw",
+      "book/bullet-view-poses/views/readout-view.ts?raw",
+      "book/card-pose-read-once/example.ts?raw",
+      "book/card-pose-read-once/main.ts?raw",
+      "book/card-pose-read-once/models/gallery-model.ts?raw",
+      "book/card-pose-read-once/models/index.ts?raw",
+      "book/card-pose-read-once/views/gallery-view.ts?raw",
+      "book/card-pose-read-once/views/index.ts?raw",
+      "book/carry-over-cannon/example.ts?raw",
+      "book/carry-over-cannon/main.ts?raw",
+      "book/carry-over-cannon/models/cannon-model.ts?raw",
+      "book/carry-over-cannon/models/carry-over-cannon-model.ts?raw",
+      "book/carry-over-cannon/models/index.ts?raw",
+      "book/carry-over-cannon/views/cannon-row-view.ts?raw",
+      "book/carry-over-cannon/views/index.ts?raw",
+      "book/carry-over-cannon/views/legend-view.ts?raw",
+      "book/carry-over-cannon/views/step-picker-view.ts?raw",
+      "book/cat-in-tiles/data/index.ts?raw",
+      "book/cat-in-tiles/data/maze-layout.ts?raw",
+      "book/cat-in-tiles/example.ts?raw",
+      "book/cat-in-tiles/main.ts?raw",
+      "book/cat-in-tiles/models/cat-model.ts?raw",
+      "book/cat-in-tiles/models/index.ts?raw",
+      "book/cat-in-tiles/views/cat-view.ts?raw",
+      "book/cat-in-tiles/views/index.ts?raw",
+      "book/cat-in-tiles/views/maze-view.ts?raw",
+      "book/cat-in-tiles/views/position-view.ts?raw",
+      "book/cat-in-tiles/views/tile-size.ts?raw",
+      "book/chest-that-waits/example.ts?raw",
+      "book/chest-that-waits/main.ts?raw",
+      "book/chest-that-waits/models/chest-model.ts?raw",
+      "book/chest-that-waits/models/index.ts?raw",
+      "book/chest-that-waits/views/button-view.ts?raw",
+      "book/chest-that-waits/views/chest-view.ts?raw",
+      "book/chest-that-waits/views/index.ts?raw",
+      "book/chest-that-waits/views/phase-readout-view.ts?raw",
+      "book/composed-grid-game/example.ts?raw",
+      "book/composed-grid-game/main.ts?raw",
+      "book/composed-grid-game/models/game-model.ts?raw",
+      "book/composed-grid-game/models/grid-model.ts?raw",
+      "book/composed-grid-game/models/index.ts?raw",
+      "book/composed-grid-game/models/player-model.ts?raw",
+      "book/composed-grid-game/views/dots-view.tsx?raw",
+      "book/composed-grid-game/views/game-view.tsx?raw",
+      "book/composed-grid-game/views/hud-view.tsx?raw",
+      "book/composed-grid-game/views/index.ts?raw",
+      "book/composed-grid-game/views/keyboard-input-view.ts?raw",
+      "book/composed-grid-game/views/lives-view.tsx?raw",
+      "book/composed-grid-game/views/score-label-view.tsx?raw",
+      "book/composed-grid-game/views/ship-view.tsx?raw",
+      "book/composed-grid-game/views/spikes-view.tsx?raw",
+      "book/composed-grid-game/views/toggle-bar-view.tsx?raw",
+      "book/composed-grid-game/views/view-constants.ts?raw",
+      "book/composed-grid-game/views/walls-view.tsx?raw",
+      "book/composed-grid-game-minimap/example.ts?raw",
+      "book/composed-grid-game-minimap/main.ts?raw",
+      "book/composed-grid-game-minimap/models/game-model.ts?raw",
+      "book/composed-grid-game-minimap/models/grid-model.ts?raw",
+      "book/composed-grid-game-minimap/models/index.ts?raw",
+      "book/composed-grid-game-minimap/models/player-model.ts?raw",
+      "book/composed-grid-game-minimap/views/dots-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/game-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/hud-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/index.ts?raw",
+      "book/composed-grid-game-minimap/views/keyboard-input-view.ts?raw",
+      "book/composed-grid-game-minimap/views/lives-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/minimap-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/score-label-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/ship-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/spikes-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/toggle-bar-view.tsx?raw",
+      "book/composed-grid-game-minimap/views/view-constants.ts?raw",
+      "book/composed-grid-game-minimap/views/walls-view.tsx?raw",
+      "book/countdown-ticks/example.ts?raw",
+      "book/countdown-ticks/main.ts?raw",
+      "book/countdown-ticks/models/countdown-model.ts?raw",
+      "book/countdown-ticks/models/index.ts?raw",
+      "book/countdown-ticks/views/countdown-view.ts?raw",
+      "book/countdown-ticks/views/index.ts?raw",
+      "book/delta-cap/example.ts?raw",
+      "book/delta-cap/main.ts?raw",
+      "book/delta-cap/models/ball-model.ts?raw",
+      "book/delta-cap/models/index.ts?raw",
+      "book/delta-cap/views/button-view.ts?raw",
+      "book/delta-cap/views/index.ts?raw",
+      "book/delta-cap/views/lane-view.ts?raw",
+      "book/digger-stand-ins/example.ts?raw",
+      "book/digger-stand-ins/main.ts?raw",
+      "book/digger-stand-ins/models/digger-model.ts?raw",
+      "book/digger-stand-ins/models/index.ts?raw",
+      "book/digger-stand-ins/models/test-run-model.ts?raw",
+      "book/digger-stand-ins/views/digger-view.ts?raw",
+      "book/digger-stand-ins/views/field-view.ts?raw",
+      "book/digger-stand-ins/views/index.ts?raw",
+      "book/digger-stand-ins/views/test-run-view.ts?raw",
+      "book/digger-timeline/example.ts?raw",
+      "book/digger-timeline/main.ts?raw",
+      "book/digger-timeline/models/digger-model.ts?raw",
+      "book/digger-timeline/models/index.ts?raw",
+      "book/digger-timeline/views/field-view.ts?raw",
+      "book/digger-timeline/views/index.ts?raw",
+      "book/door-slide/example.ts?raw",
+      "book/door-slide/main.ts?raw",
+      "book/door-slide/models/door-model.ts?raw",
+      "book/door-slide/models/index.ts?raw",
+      "book/door-slide/views/corridor-view.ts?raw",
+      "book/door-slide/views/door-view.ts?raw",
+      "book/door-slide/views/draw-door-panel.ts?raw",
+      "book/door-slide/views/index.ts?raw",
+      "book/door-slide/views/snapping-door-view.ts?raw",
+      "book/dug-tiles-refresh/example.ts?raw",
+      "book/dug-tiles-refresh/main.ts?raw",
+      "book/dug-tiles-refresh/meter/frame-meter.ts?raw",
+      "book/dug-tiles-refresh/meter/index.ts?raw",
+      "book/dug-tiles-refresh/models/field-model.ts?raw",
+      "book/dug-tiles-refresh/models/index.ts?raw",
+      "book/dug-tiles-refresh/models/seeded-random.ts?raw",
+      "book/dug-tiles-refresh/views/diggers-view.ts?raw",
+      "book/dug-tiles-refresh/views/index.ts?raw",
+      "book/dug-tiles-refresh/views/meter-view.ts?raw",
+      "book/dug-tiles-refresh/views/tile-grid-view.ts?raw",
+      "book/first-game/example.ts?raw",
+      "book/first-game/main.ts?raw",
+      "book/first-game/models/ball-model.ts?raw",
+      "book/first-game/models/index.ts?raw",
+      "book/first-game/views/ball-view.ts?raw",
+      "book/first-game/views/index.ts?raw",
+      "book/first-game-two-views/example.ts?raw",
+      "book/first-game-two-views/main.ts?raw",
+      "book/first-game-two-views/models/ball-model.ts?raw",
+      "book/first-game-two-views/models/index.ts?raw",
+      "book/first-game-two-views/views/ball-view.ts?raw",
+      "book/first-game-two-views/views/height-view.ts?raw",
+      "book/first-game-two-views/views/index.ts?raw",
+      "book/grid-read-once/example.ts?raw",
+      "book/grid-read-once/main.ts?raw",
+      "book/grid-read-once/models/index.ts?raw",
+      "book/grid-read-once/models/level-model.ts?raw",
+      "book/grid-read-once/views/bad-view.ts?raw",
+      "book/grid-read-once/views/draw-grid.ts?raw",
+      "book/grid-read-once/views/good-view.ts?raw",
+      "book/grid-read-once/views/index.ts?raw",
+      "book/grid-read-once/views/level-view.ts?raw",
+      "book/hand-state-by-id/example.ts?raw",
+      "book/hand-state-by-id/main.ts?raw",
+      "book/hand-state-by-id/models/hand-model.ts?raw",
+      "book/hand-state-by-id/models/index.ts?raw",
+      "book/hand-state-by-id/views/button-view.tsx?raw",
+      "book/hand-state-by-id/views/card-view.tsx?raw",
+      "book/hand-state-by-id/views/hand-view-model.ts?raw",
+      "book/hand-state-by-id/views/hand-view.tsx?raw",
+      "book/hand-state-by-id/views/index.ts?raw",
+      "book/hand-state-by-slot/example.ts?raw",
+      "book/hand-state-by-slot/main.ts?raw",
+      "book/hand-state-by-slot/models/hand-model.ts?raw",
+      "book/hand-state-by-slot/models/index.ts?raw",
+      "book/hand-state-by-slot/views/button-view.tsx?raw",
+      "book/hand-state-by-slot/views/card-view.tsx?raw",
+      "book/hand-state-by-slot/views/hand-view-model.ts?raw",
+      "book/hand-state-by-slot/views/hand-view.tsx?raw",
+      "book/hand-state-by-slot/views/index.ts?raw",
+      "book/hand-state-in-slots/example.ts?raw",
+      "book/hand-state-in-slots/main.ts?raw",
+      "book/hand-state-in-slots/models/hand-model.ts?raw",
+      "book/hand-state-in-slots/models/index.ts?raw",
+      "book/hand-state-in-slots/views/button-view.tsx?raw",
+      "book/hand-state-in-slots/views/card-view.tsx?raw",
+      "book/hand-state-in-slots/views/hand-view.tsx?raw",
+      "book/hand-state-in-slots/views/index.ts?raw",
+      "book/jsx-card-on-refresh/example.ts?raw",
+      "book/jsx-card-on-refresh/main.ts?raw",
+      "book/jsx-card-on-refresh/models/index.ts?raw",
+      "book/jsx-card-on-refresh/models/turn-order-model.ts?raw",
+      "book/jsx-card-on-refresh/views/card-view.tsx?raw",
+      "book/jsx-card-on-refresh/views/index.ts?raw",
+      "book/jsx-card-on-refresh/views/table-view.tsx?raw",
+      "book/jsx-ship-shield/example.ts?raw",
+      "book/jsx-ship-shield/main.ts?raw",
+      "book/jsx-ship-shield/models/index.ts?raw",
+      "book/jsx-ship-shield/models/ship-model.ts?raw",
+      "book/jsx-ship-shield/views/game-view.tsx?raw",
+      "book/jsx-ship-shield/views/index.ts?raw",
+      "book/jsx-ship-shield/views/ship-view.tsx?raw",
+      "book/jsx-ship-shield/views/textures.ts?raw",
+      "book/lift-in-three-views/example.ts?raw",
+      "book/lift-in-three-views/main.ts?raw",
+      "book/lift-in-three-views/models/index.ts?raw",
+      "book/lift-in-three-views/models/lift-model.ts?raw",
+      "book/lift-in-three-views/views/dial-view.ts?raw",
+      "book/lift-in-three-views/views/index.ts?raw",
+      "book/lift-in-three-views/views/lift-windows-view.ts?raw",
+      "book/lift-in-three-views/views/panel-view.ts?raw",
+      "book/lift-in-three-views/views/shaft-view.ts?raw",
+      "book/list-bullet-slots/example.ts?raw",
+      "book/list-bullet-slots/main.ts?raw",
+      "book/list-bullet-slots/models/index.ts?raw",
+      "book/list-bullet-slots/models/shooter-model.ts?raw",
+      "book/list-bullet-slots/views/bullet-view.tsx?raw",
+      "book/list-bullet-slots/views/index.ts?raw",
+      "book/list-bullet-slots/views/ship-view.tsx?raw",
+      "book/list-bullet-slots/views/shooter-view.tsx?raw",
+      "book/list-mixed-enemies/example.ts?raw",
+      "book/list-mixed-enemies/main.ts?raw",
+      "book/list-mixed-enemies/models/index.ts?raw",
+      "book/list-mixed-enemies/models/sky-model.ts?raw",
+      "book/list-mixed-enemies/views/asteroid-shape.tsx?raw",
+      "book/list-mixed-enemies/views/index.ts?raw",
+      "book/list-mixed-enemies/views/sky-view.tsx?raw",
+      "book/list-mixed-enemies/views/textures.ts?raw",
+      "book/lives-view-bindings/example.ts?raw",
+      "book/lives-view-bindings/main.ts?raw",
+      "book/lives-view-bindings/models/game-model.ts?raw",
+      "book/lives-view-bindings/models/index.ts?raw",
+      "book/lives-view-bindings/models/ship-model.ts?raw",
+      "book/lives-view-bindings/views/game-view.ts?raw",
+      "book/lives-view-bindings/views/index.ts?raw",
+      "book/lives-view-bindings/views/lives-view.ts?raw",
+      "book/match-celebration/example.ts?raw",
+      "book/match-celebration/main.ts?raw",
+      "book/match-celebration/models/board-model.ts?raw",
+      "book/match-celebration/models/index.ts?raw",
+      "book/match-celebration/views/board-layout.ts?raw",
+      "book/match-celebration/views/board-view.ts?raw",
+      "book/match-celebration/views/celebration-view.ts?raw",
+      "book/match-celebration/views/flash-overlay-view.ts?raw",
+      "book/match-celebration/views/game-view.tsx?raw",
+      "book/match-celebration/views/gems-view.ts?raw",
+      "book/match-celebration/views/index.ts?raw",
+      "book/match-celebration/views/match-steps.ts?raw",
+      "book/match-effects-view-model/example.ts?raw",
+      "book/match-effects-view-model/main.ts?raw",
+      "book/match-effects-view-model/models/board-model.ts?raw",
+      "book/match-effects-view-model/models/index.ts?raw",
+      "book/match-effects-view-model/views/board-layout.ts?raw",
+      "book/match-effects-view-model/views/board-view.ts?raw",
+      "book/match-effects-view-model/views/game-view.tsx?raw",
+      "book/match-effects-view-model/views/gems-view.ts?raw",
+      "book/match-effects-view-model/views/index.ts?raw",
+      "book/match-effects-view-model/views/match-effects-view-model.ts?raw",
+      "book/match-effects-view-model/views/match-steps.ts?raw",
+      "book/object-values-swarm/example.ts?raw",
+      "book/object-values-swarm/main.ts?raw",
+      "book/object-values-swarm/meter/frame-meter.ts?raw",
+      "book/object-values-swarm/meter/index.ts?raw",
+      "book/object-values-swarm/models/index.ts?raw",
+      "book/object-values-swarm/models/seeded-random.ts?raw",
+      "book/object-values-swarm/models/swarm-model.ts?raw",
+      "book/object-values-swarm/views/index.ts?raw",
+      "book/object-values-swarm/views/meter-view.ts?raw",
+      "book/object-values-swarm/views/swarm-view.ts?raw",
+      "book/pause-and-slow-motion/example.ts?raw",
+      "book/pause-and-slow-motion/main.ts?raw",
+      "book/pause-and-slow-motion/models/ball-model.ts?raw",
+      "book/pause-and-slow-motion/models/index.ts?raw",
+      "book/pause-and-slow-motion/views/ball-view.ts?raw",
+      "book/pause-and-slow-motion/views/button-view.ts?raw",
+      "book/pause-and-slow-motion/views/clock-view.ts?raw",
+      "book/pause-and-slow-motion/views/game-view.ts?raw",
+      "book/pause-and-slow-motion/views/index.ts?raw",
+      "book/pause-and-slow-motion/views/menu-view.ts?raw",
+      "book/player-hud/example.ts?raw",
+      "book/player-hud/main.ts?raw",
+      "book/player-hud/models/index.ts?raw",
+      "book/player-hud/models/player-model.ts?raw",
+      "book/player-hud/views/button-view.tsx?raw",
+      "book/player-hud/views/easings.ts?raw",
+      "book/player-hud/views/game-view.tsx?raw",
+      "book/player-hud/views/hurt-flash-view.ts?raw",
+      "book/player-hud/views/index.ts?raw",
+      "book/player-hud/views/player-hud-view.ts?raw",
+      "book/player-hud/views/smooth-score-view.ts?raw",
+      "book/player-hud/views/status-icon-view.ts?raw",
+      "book/poll-vs-event-coins/example.ts?raw",
+      "book/poll-vs-event-coins/main.ts?raw",
+      "book/poll-vs-event-coins/models/index.ts?raw",
+      "book/poll-vs-event-coins/models/player-model.ts?raw",
+      "book/poll-vs-event-coins/views/draw-coin.ts?raw",
+      "book/poll-vs-event-coins/views/event-hud-view.ts?raw",
+      "book/poll-vs-event-coins/views/game-view.tsx?raw",
+      "book/poll-vs-event-coins/views/index.ts?raw",
+      "book/poll-vs-event-coins/views/polling-hud-view.tsx?raw",
+      "book/poll-vs-event-coins/views/view-constants.ts?raw",
+      "book/rock-heartbeat/example.ts?raw",
+      "book/rock-heartbeat/main.ts?raw",
+      "book/rock-heartbeat/models/index.ts?raw",
+      "book/rock-heartbeat/models/rock-field-model.ts?raw",
+      "book/rock-heartbeat/views/field-view.tsx?raw",
+      "book/rock-heartbeat/views/heartbeat-view.ts?raw",
+      "book/rock-heartbeat/views/index.ts?raw",
+      "book/rock-heartbeat/views/rock-audio-view.ts?raw",
+      "book/rock-heartbeat/views/sounds.ts?raw",
+      "book/score-roll-up/example.ts?raw",
+      "book/score-roll-up/main.ts?raw",
+      "book/score-roll-up/models/gem-model.ts?raw",
+      "book/score-roll-up/models/index.ts?raw",
+      "book/score-roll-up/views/hunt-view.ts?raw",
+      "book/score-roll-up/views/index.ts?raw",
+      "book/score-roll-up/views/score-view.ts?raw",
+      "book/seeded-boards/example.ts?raw",
+      "book/seeded-boards/main.ts?raw",
+      "book/seeded-boards/models/board-model.ts?raw",
+      "book/seeded-boards/models/index.ts?raw",
+      "book/seeded-boards/models/seeded-random.ts?raw",
+      "book/seeded-boards/views/board-view.ts?raw",
+      "book/seeded-boards/views/index.ts?raw",
+      "book/shield-on-the-clock/example.ts?raw",
+      "book/shield-on-the-clock/main.ts?raw",
+      "book/shield-on-the-clock/models/index.ts?raw",
+      "book/shield-on-the-clock/models/shield-model.ts?raw",
+      "book/shield-on-the-clock/models/timeout-shield-model.ts?raw",
+      "book/shield-on-the-clock/views/button-view.ts?raw",
+      "book/shield-on-the-clock/views/index.ts?raw",
+      "book/shield-on-the-clock/views/shield-view.ts?raw",
+      "book/ship-audio-view/example.ts?raw",
+      "book/ship-audio-view/main.ts?raw",
+      "book/ship-audio-view/models/game-model.ts?raw",
+      "book/ship-audio-view/models/index.ts?raw",
+      "book/ship-audio-view/views/game-view.tsx?raw",
+      "book/ship-audio-view/views/index.ts?raw",
+      "book/ship-audio-view/views/ship-audio-view.ts?raw",
+      "book/ship-audio-view/views/sounds.ts?raw",
+      "book/shots-fired-count/example.ts?raw",
+      "book/shots-fired-count/main.ts?raw",
+      "book/shots-fired-count/models/index.ts?raw",
+      "book/shots-fired-count/models/ship-model.ts?raw",
+      "book/shots-fired-count/views/game-view.ts?raw",
+      "book/shots-fired-count/views/index.ts?raw",
+      "book/shots-fired-count/views/ship-view.ts?raw",
+      "book/shots-fired-count/views/shot-reactions-view.ts?raw",
+      "book/sprite-pool/example.ts?raw",
+      "book/sprite-pool/main.ts?raw",
+      "book/sprite-pool/meter/frame-meter.ts?raw",
+      "book/sprite-pool/meter/index.ts?raw",
+      "book/sprite-pool/models/fountain-model.ts?raw",
+      "book/sprite-pool/models/index.ts?raw",
+      "book/sprite-pool/models/seeded-random.ts?raw",
+      "book/sprite-pool/views/index.ts?raw",
+      "book/sprite-pool/views/meter-view.ts?raw",
+      "book/sprite-pool/views/sparks-view.ts?raw",
+      "book/stage-music/example.ts?raw",
+      "book/stage-music/main.ts?raw",
+      "book/stage-music/models/index.ts?raw",
+      "book/stage-music/models/stage-model.ts?raw",
+      "book/stage-music/views/beat-pulse-view.ts?raw",
+      "book/stage-music/views/index.ts?raw",
+      "book/stage-music/views/music-view.ts?raw",
+      "book/stage-music/views/songs.ts?raw",
+      "book/stage-music/views/stage-view.tsx?raw",
+      "book/stopwatch-buttons/example.ts?raw",
+      "book/stopwatch-buttons/main.ts?raw",
+      "book/stopwatch-buttons/models/index.ts?raw",
+      "book/stopwatch-buttons/models/stopwatch-model.ts?raw",
+      "book/stopwatch-buttons/views/button-view.ts?raw",
+      "book/stopwatch-buttons/views/index.ts?raw",
+      "book/stopwatch-buttons/views/stopwatch-view.ts?raw",
+      "book/switch-game-phases/example.ts?raw",
+      "book/switch-game-phases/main.ts?raw",
+      "book/switch-game-phases/models/game-model.ts?raw",
+      "book/switch-game-phases/models/index.ts?raw",
+      "book/switch-game-phases/views/game-over-view.tsx?raw",
+      "book/switch-game-phases/views/game-view.tsx?raw",
+      "book/switch-game-phases/views/index.ts?raw",
+      "book/switch-game-phases/views/play-area-view.tsx?raw",
+      "book/switch-game-phases/views/title-view.tsx?raw",
+      "book/switch-game-phases/views/view-constants.ts?raw",
+      "book/thrusting-ship/example.ts?raw",
+      "book/thrusting-ship/main.ts?raw",
+      "book/thrusting-ship/models/index.ts?raw",
+      "book/thrusting-ship/models/ship-model.ts?raw",
+      "book/thrusting-ship/views/index.ts?raw",
+      "book/thrusting-ship/views/ship-view.ts?raw",
+      "book/untangled-ball/example.ts?raw",
+      "book/untangled-ball/main.ts?raw",
+      "book/untangled-ball/models/ball-model.ts?raw",
+      "book/untangled-ball/models/index.ts?raw",
+      "book/untangled-ball/views/ball-view.ts?raw",
+      "book/untangled-ball/views/height-view.ts?raw",
+      "book/untangled-ball/views/index.ts?raw",
+      "book/win-banner-poses/example.ts?raw",
+      "book/win-banner-poses/main.ts?raw",
+      "book/win-banner-poses/models/index.ts?raw",
+      "book/win-banner-poses/models/win-round-model.ts?raw",
+      "book/win-banner-poses/views/index.ts?raw",
+      "book/win-banner-poses/views/pose-frame-view.ts?raw",
+      "book/win-banner-poses/views/win-banner-view.ts?raw",
+      "book/wipe-motion-setting/example.ts?raw",
+      "book/wipe-motion-setting/main.ts?raw",
+      "book/wipe-motion-setting/models/index.ts?raw",
+      "book/wipe-motion-setting/models/level-model.ts?raw",
+      "book/wipe-motion-setting/views/game-view.tsx?raw",
+      "book/wipe-motion-setting/views/index.ts?raw",
+      "book/wipe-motion-setting/views/level-pane-view.ts?raw",
+      "book/wipe-motion-setting/views/switch-view.tsx?raw",
+      "book/wipe-motion-setting/views/wipe-view-model.ts?raw",
+      "book/wipe-reduced-motion/example.ts?raw",
+      "book/wipe-reduced-motion/main.ts?raw",
+      "book/wipe-reduced-motion/models/index.ts?raw",
+      "book/wipe-reduced-motion/models/level-model.ts?raw",
+      "book/wipe-reduced-motion/views/game-view.tsx?raw",
+      "book/wipe-reduced-motion/views/index.ts?raw",
+      "book/wipe-reduced-motion/views/level-pane-view.ts?raw",
+      "book/wipe-reduced-motion/views/wipe-view-model.ts?raw",
+      "examples/bouncing-ball/example.ts?raw",
+      "examples/bouncing-ball/main.ts?raw",
+      "examples/bouncing-ball/models/ball-model.ts?raw",
+      "examples/bouncing-ball/models/index.ts?raw",
+      "examples/bouncing-ball/views/ball-view.ts?raw",
+      "examples/bouncing-ball/views/index.ts?raw",
+      "examples/bouncing-ball-jsx/example.ts?raw",
+      "examples/bouncing-ball-jsx/main.ts?raw",
+      "examples/bouncing-ball-jsx/models/ball-model.ts?raw",
+      "examples/bouncing-ball-jsx/models/index.ts?raw",
+      "examples/bouncing-ball-jsx/views/ball-view.tsx?raw",
+      "examples/bouncing-ball-jsx/views/index.ts?raw",
+      "examples/clock/example.ts?raw",
+      "examples/clock/main.ts?raw",
+      "examples/clock/models/clock-model.ts?raw",
+      "examples/clock/models/index.ts?raw",
+      "examples/clock/views/clock-view.ts?raw",
+      "examples/clock/views/index.ts?raw",
+      "examples/countdown-timer/example.ts?raw",
+      "examples/countdown-timer/main.ts?raw",
+      "examples/countdown-timer/models/index.ts?raw",
+      "examples/countdown-timer/models/timer-model.ts?raw",
+      "examples/countdown-timer/views/index.ts?raw",
+      "examples/countdown-timer/views/timer-view.ts?raw",
+      "examples/keyboard-sprite/example.ts?raw",
+      "examples/keyboard-sprite/main.ts?raw",
+      "examples/keyboard-sprite/models/index.ts?raw",
+      "examples/keyboard-sprite/models/sprite-model.ts?raw",
+      "examples/keyboard-sprite/views/index.ts?raw",
+      "examples/keyboard-sprite/views/sprite-view.ts?raw",
+      "examples/score-counter/example.ts?raw",
+      "examples/score-counter/main.ts?raw",
+      "examples/score-counter/models/frenzy-model.ts?raw",
+      "examples/score-counter/models/index.ts?raw",
+      "examples/score-counter/views/frenzy-view.ts?raw",
+      "examples/score-counter/views/index.ts?raw",
+      "examples/traffic-light/example.ts?raw",
+      "examples/traffic-light/main.ts?raw",
+      "examples/traffic-light/models/index.ts?raw",
+      "examples/traffic-light/models/traffic-light-model.ts?raw",
+      "examples/traffic-light/views/index.ts?raw",
+      "examples/traffic-light/views/traffic-light-view.ts?raw",
+      "examples/traffic-light-jsx/example.ts?raw",
+      "examples/traffic-light-jsx/main.ts?raw",
+      "examples/traffic-light-jsx/models/index.ts?raw",
+      "examples/traffic-light-jsx/models/traffic-light-model.ts?raw",
+      "examples/traffic-light-jsx/views/index.ts?raw",
+      "examples/traffic-light-jsx/views/light-view.tsx?raw",
+      "examples/traffic-light-jsx/views/traffic-light-view.tsx?raw",
+      "book/banner-phases/example.ts",
+      "book/big-step-skips-a-phase/example.ts",
+      "book/bobbing-popup/example.ts",
+      "book/bullet-that-drifts/example.ts",
+      "book/bullet-view-poses/example.ts",
+      "book/card-pose-read-once/example.ts",
+      "book/carry-over-cannon/example.ts",
+      "book/cat-in-tiles/example.ts",
+      "book/chest-that-waits/example.ts",
+      "book/composed-grid-game/example.ts",
+      "book/composed-grid-game-minimap/example.ts",
+      "book/countdown-ticks/example.ts",
+      "book/delta-cap/example.ts",
+      "book/digger-stand-ins/example.ts",
+      "book/digger-timeline/example.ts",
+      "book/door-slide/example.ts",
+      "book/dug-tiles-refresh/example.ts",
+      "book/first-game/example.ts",
+      "book/first-game-two-views/example.ts",
+      "book/grid-read-once/example.ts",
+      "book/hand-state-by-id/example.ts",
+      "book/hand-state-by-slot/example.ts",
+      "book/hand-state-in-slots/example.ts",
+      "book/jsx-card-on-refresh/example.ts",
+      "book/jsx-ship-shield/example.ts",
+      "book/lift-in-three-views/example.ts",
+      "book/list-bullet-slots/example.ts",
+      "book/list-mixed-enemies/example.ts",
+      "book/lives-view-bindings/example.ts",
+      "book/match-celebration/example.ts",
+      "book/match-effects-view-model/example.ts",
+      "book/object-values-swarm/example.ts",
+      "book/pause-and-slow-motion/example.ts",
+      "book/player-hud/example.ts",
+      "book/poll-vs-event-coins/example.ts",
+      "book/rock-heartbeat/example.ts",
+      "book/score-roll-up/example.ts",
+      "book/seeded-boards/example.ts",
+      "book/shield-on-the-clock/example.ts",
+      "book/ship-audio-view/example.ts",
+      "book/shots-fired-count/example.ts",
+      "book/sprite-pool/example.ts",
+      "book/stage-music/example.ts",
+      "book/stopwatch-buttons/example.ts",
+      "book/switch-game-phases/example.ts",
+      "book/thrusting-ship/example.ts",
+      "book/untangled-ball/example.ts",
+      "book/win-banner-poses/example.ts",
+      "book/wipe-motion-setting/example.ts",
+      "book/wipe-reduced-motion/example.ts",
+      "examples/bouncing-ball/example.ts",
+      "examples/bouncing-ball-jsx/example.ts",
+      "examples/clock/example.ts",
+      "examples/countdown-timer/example.ts",
+      "examples/keyboard-sprite/example.ts",
+      "examples/score-counter/example.ts",
+      "examples/traffic-light/example.ts",
+      "examples/traffic-light-jsx/example.ts"
+    ],
+    "css": [
+      "assets/playground-DsZ_ITfT.css"
+    ]
+  },
+  "_playground-DsZ_ITfT.css": {
+    "file": "assets/playground-DsZ_ITfT.css",
+    "src": "_playground-DsZ_ITfT.css"
+  },
+  "_preload-helper-tZzZua0T.js": {
+    "file": "assets/preload-helper-tZzZua0T.js",
+    "name": "preload-helper"
+  },
+  "_reaction-Bfs79Xnn.js": {
+    "file": "assets/reaction-Bfs79Xnn.js",
+    "name": "reaction",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js"
+    ]
+  },
+  "_rolldown-runtime-CbXtAM7H.js": {
+    "file": "assets/rolldown-runtime-CbXtAM7H.js",
+    "name": "rolldown-runtime"
+  },
+  "_sprite-model-CukxSN8k.js": {
+    "file": "assets/sprite-model-CukxSN8k.js",
+    "name": "sprite-model"
+  },
+  "_sprite-view-D-i78zGH.js": {
+    "file": "assets/sprite-view-D-i78zGH.js",
+    "name": "sprite-view"
+  },
+  "_src--kNDSjod.js": {
+    "file": "assets/src--kNDSjod.js",
+    "name": "src",
+    "imports": [
+      "_container-mixin-BuCt7AYz.js"
+    ]
+  },
+  "_src-B1VN_dYR.js": {
+    "file": "assets/src-B1VN_dYR.js",
+    "name": "src",
+    "imports": [
+      "_element-mixin-BrzGn-nE.js"
+    ]
+  },
+  "_src-C-fA3_fz.js": {
+    "file": "assets/src-C-fA3_fz.js",
+    "name": "src",
+    "imports": [
+      "_object3d-mixin-CPbby9wU.js"
+    ]
+  },
+  "_switch-Co_RXFsP.js": {
+    "file": "assets/switch-Co_RXFsP.js",
+    "name": "switch",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js"
+    ]
+  },
+  "_three.core-JA3UL7JN.js": {
+    "file": "assets/three.core-JA3UL7JN.js",
+    "name": "three.core"
+  },
+  "_three.module-B8732qmZ.js": {
+    "file": "assets/three.module-B8732qmZ.js",
+    "name": "three.module",
+    "imports": [
+      "_three.core-JA3UL7JN.js"
+    ]
+  },
+  "_tick-counter-Dk_CX4Xz.js": {
+    "file": "assets/tick-counter-Dk_CX4Xz.js",
+    "name": "tick-counter"
+  },
+  "_timer-model-Dy7aO0b1.js": {
+    "file": "assets/timer-model-Dy7aO0b1.js",
+    "name": "timer-model"
+  },
+  "_timer-view-Cch2p-9M.js": {
+    "file": "assets/timer-view-Cch2p-9M.js",
+    "name": "timer-view"
+  },
+  "_toneMappingBits-CwUj-GZt.js": {
+    "file": "assets/toneMappingBits-CwUj-GZt.js",
+    "name": "toneMappingBits",
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_isMobile-CDZeHBYg.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_WebGLRenderer-CeiNeST0.js",
+      "_WebGPURenderer-B4ZMD4Nd.js",
+      "_CubeTexture-CSLRQbVN.js"
+    ]
+  },
+  "_traffic-light-model-CMPlh1IY.js": {
+    "file": "assets/traffic-light-model-CMPlh1IY.js",
+    "name": "traffic-light-model"
+  },
+  "_traffic-light-model-MjBNX68K.js": {
+    "file": "assets/traffic-light-model-MjBNX68K.js",
+    "name": "traffic-light-model"
+  },
+  "_traffic-light-view-Cp7kfmGf.js": {
+    "file": "assets/traffic-light-view-Cp7kfmGf.js",
+    "name": "traffic-light-view"
+  },
+  "_traffic-light-view-DQBW_iFg.js": {
+    "file": "assets/traffic-light-view-DQBW_iFg.js",
+    "name": "traffic-light-view"
+  },
+  "_view-tick-api-DAlrDFkv.js": {
+    "file": "assets/view-tick-api-DAlrDFkv.js",
+    "name": "view-tick-api",
+    "imports": [
+      "_tick-counter-Dk_CX4Xz.js"
+    ]
+  },
+  "_views-B0ZqK-qC.js": {
+    "file": "assets/views-B0ZqK-qC.js",
+    "name": "views"
+  },
+  "_views-BmBmM3GH.js": {
+    "file": "assets/views-BmBmM3GH.js",
+    "name": "views"
+  },
+  "_views-BybSqlov.js": {
+    "file": "assets/views-BybSqlov.js",
+    "name": "views"
+  },
+  "_views-CT94UDJI.js": {
+    "file": "assets/views-CT94UDJI.js",
+    "name": "views"
+  },
+  "_views-D6by-OVM.js": {
+    "file": "assets/views-D6by-OVM.js",
+    "name": "views"
+  },
+  "_views-D9eSiqRZ.js": {
+    "file": "assets/views-D9eSiqRZ.js",
+    "name": "views"
+  },
+  "_views-DWk9FAfq.js": {
+    "file": "assets/views-DWk9FAfq.js",
+    "name": "views"
+  },
+  "_views-fBqDrrCa.js": {
+    "file": "assets/views-fBqDrrCa.js",
+    "name": "views"
+  },
+  "_when-conditions-6KGbF6B_.js": {
+    "file": "assets/when-conditions-6KGbF6B_.js",
+    "name": "when-conditions",
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_reaction-Bfs79Xnn.js"
+    ]
+  },
+  "book/banner-phases/example.ts": {
+    "file": "assets/example-CVymiPSb.js",
+    "name": "example",
+    "src": "book/banner-phases/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/example.ts?raw": {
+    "file": "assets/example-CiICA5mA.js",
+    "name": "example",
+    "src": "book/banner-phases/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/main.ts?raw": {
+    "file": "assets/main-o4PNFFHH.js",
+    "name": "main",
+    "src": "book/banner-phases/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/models/banner-model.ts?raw": {
+    "file": "assets/banner-model-Dh3rpQph.js",
+    "name": "banner-model",
+    "src": "book/banner-phases/models/banner-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/models/index.ts?raw": {
+    "file": "assets/models-DAN3Z1DZ.js",
+    "name": "models",
+    "src": "book/banner-phases/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/views/banner-view.ts?raw": {
+    "file": "assets/banner-view-BO35O_j3.js",
+    "name": "banner-view",
+    "src": "book/banner-phases/views/banner-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/views/button-view.ts?raw": {
+    "file": "assets/button-view-DVnrK1vh.js",
+    "name": "button-view",
+    "src": "book/banner-phases/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/views/index.ts?raw": {
+    "file": "assets/views-BMmum0im.js",
+    "name": "views",
+    "src": "book/banner-phases/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/banner-phases/views/phase-readout-view.ts?raw": {
+    "file": "assets/phase-readout-view-D5QllbJ1.js",
+    "name": "phase-readout-view",
+    "src": "book/banner-phases/views/phase-readout-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/data/durations.ts?raw": {
+    "file": "assets/durations-Dp0bT-a4.js",
+    "name": "durations",
+    "src": "book/big-step-skips-a-phase/data/durations.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/data/index.ts?raw": {
+    "file": "assets/data-Bjpgy4NW.js",
+    "name": "data",
+    "src": "book/big-step-skips-a-phase/data/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/data/start-boards.ts?raw": {
+    "file": "assets/start-boards-CuIr_TIw.js",
+    "name": "start-boards",
+    "src": "book/big-step-skips-a-phase/data/start-boards.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/example.ts": {
+    "file": "assets/example-4iav0LNz.js",
+    "name": "example",
+    "src": "book/big-step-skips-a-phase/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/example.ts?raw": {
+    "file": "assets/example-C2aj8Cig.js",
+    "name": "example",
+    "src": "book/big-step-skips-a-phase/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/main.ts?raw": {
+    "file": "assets/main-DeLG3bah.js",
+    "name": "main",
+    "src": "book/big-step-skips-a-phase/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/models/board-model.ts?raw": {
+    "file": "assets/board-model-po5VmfXf.js",
+    "name": "board-model",
+    "src": "book/big-step-skips-a-phase/models/board-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/models/index.ts?raw": {
+    "file": "assets/models-WZtEhr_2.js",
+    "name": "models",
+    "src": "book/big-step-skips-a-phase/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/models/swap-trial-model.ts?raw": {
+    "file": "assets/swap-trial-model-CB5x8w6i.js",
+    "name": "swap-trial-model",
+    "src": "book/big-step-skips-a-phase/models/swap-trial-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/views/board-view.ts?raw": {
+    "file": "assets/board-view-A12rj770.js",
+    "name": "board-view",
+    "src": "book/big-step-skips-a-phase/views/board-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/views/index.ts?raw": {
+    "file": "assets/views-B06FVS2v.js",
+    "name": "views",
+    "src": "book/big-step-skips-a-phase/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/views/lane-view.ts?raw": {
+    "file": "assets/lane-view-D68nZL2_.js",
+    "name": "lane-view",
+    "src": "book/big-step-skips-a-phase/views/lane-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/big-step-skips-a-phase/views/trial-view.ts?raw": {
+    "file": "assets/trial-view-4BUJOZ43.js",
+    "name": "trial-view",
+    "src": "book/big-step-skips-a-phase/views/trial-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/example.ts": {
+    "file": "assets/example-C2Aqg2sN.js",
+    "name": "example",
+    "src": "book/bobbing-popup/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/example.ts?raw": {
+    "file": "assets/example-CXgOJDbp.js",
+    "name": "example",
+    "src": "book/bobbing-popup/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/main.ts?raw": {
+    "file": "assets/main-DuxHhSyx.js",
+    "name": "main",
+    "src": "book/bobbing-popup/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/models/index.ts?raw": {
+    "file": "assets/models-DWhpOFUk.js",
+    "name": "models",
+    "src": "book/bobbing-popup/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/models/popup-model.ts?raw": {
+    "file": "assets/popup-model-Cx-Le9XM.js",
+    "name": "popup-model",
+    "src": "book/bobbing-popup/models/popup-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/views/index.ts?raw": {
+    "file": "assets/views-CF44Uo6A.js",
+    "name": "views",
+    "src": "book/bobbing-popup/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/views/popup-view.ts?raw": {
+    "file": "assets/popup-view-BcTH-uj4.js",
+    "name": "popup-view",
+    "src": "book/bobbing-popup/views/popup-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bobbing-popup/views/stage-view.ts?raw": {
+    "file": "assets/stage-view-Bu7vjfQY.js",
+    "name": "stage-view",
+    "src": "book/bobbing-popup/views/stage-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/example.ts": {
+    "file": "assets/example-D_uz-r6i.js",
+    "name": "example",
+    "src": "book/bullet-that-drifts/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/example.ts?raw": {
+    "file": "assets/example-C23-ZWTU.js",
+    "name": "example",
+    "src": "book/bullet-that-drifts/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/main.ts?raw": {
+    "file": "assets/main-JBpm_zJ9.js",
+    "name": "main",
+    "src": "book/bullet-that-drifts/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/models/bullet-model.ts?raw": {
+    "file": "assets/bullet-model-BaaGtI10.js",
+    "name": "bullet-model",
+    "src": "book/bullet-that-drifts/models/bullet-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/models/index.ts?raw": {
+    "file": "assets/models-DuZEOi6X.js",
+    "name": "models",
+    "src": "book/bullet-that-drifts/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/views/bullet-view.ts?raw": {
+    "file": "assets/bullet-view-COaBwDfk.js",
+    "name": "bullet-view",
+    "src": "book/bullet-that-drifts/views/bullet-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/views/drifting-bullet-view.ts?raw": {
+    "file": "assets/drifting-bullet-view-Cqw2qvu-.js",
+    "name": "drifting-bullet-view",
+    "src": "book/bullet-that-drifts/views/drifting-bullet-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/views/index.ts?raw": {
+    "file": "assets/views-3vFU6MA-.js",
+    "name": "views",
+    "src": "book/bullet-that-drifts/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/views/range-view.ts?raw": {
+    "file": "assets/range-view-BpHPdDZd.js",
+    "name": "range-view",
+    "src": "book/bullet-that-drifts/views/range-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-that-drifts/views/time-controls-view.ts?raw": {
+    "file": "assets/time-controls-view-ILC5ywZn.js",
+    "name": "time-controls-view",
+    "src": "book/bullet-that-drifts/views/time-controls-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/example.ts": {
+    "file": "assets/example-B72VEdQo.js",
+    "name": "example",
+    "src": "book/bullet-view-poses/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/example.ts?raw": {
+    "file": "assets/example-CbW3K3tf.js",
+    "name": "example",
+    "src": "book/bullet-view-poses/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/main.ts?raw": {
+    "file": "assets/main-BauJ9hod.js",
+    "name": "main",
+    "src": "book/bullet-view-poses/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/views/bullet-view.ts?raw": {
+    "file": "assets/bullet-view-CyncYu7F.js",
+    "name": "bullet-view",
+    "src": "book/bullet-view-poses/views/bullet-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/views/index.ts?raw": {
+    "file": "assets/views-21uZiOiG.js",
+    "name": "views",
+    "src": "book/bullet-view-poses/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/views/pose-view.ts?raw": {
+    "file": "assets/pose-view-pP3vEOYN.js",
+    "name": "pose-view",
+    "src": "book/bullet-view-poses/views/pose-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/bullet-view-poses/views/readout-view.ts?raw": {
+    "file": "assets/readout-view-CT47hfio.js",
+    "name": "readout-view",
+    "src": "book/bullet-view-poses/views/readout-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/example.ts": {
+    "file": "assets/example-B2MqDrYr.js",
+    "name": "example",
+    "src": "book/card-pose-read-once/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/example.ts?raw": {
+    "file": "assets/example-DIMEfHgs.js",
+    "name": "example",
+    "src": "book/card-pose-read-once/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/main.ts?raw": {
+    "file": "assets/main-BvoOt9py.js",
+    "name": "main",
+    "src": "book/card-pose-read-once/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/models/gallery-model.ts?raw": {
+    "file": "assets/gallery-model-CsAEo0G3.js",
+    "name": "gallery-model",
+    "src": "book/card-pose-read-once/models/gallery-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/models/index.ts?raw": {
+    "file": "assets/models-xks8plem.js",
+    "name": "models",
+    "src": "book/card-pose-read-once/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/views/gallery-view.ts?raw": {
+    "file": "assets/gallery-view-DS-vhXnS.js",
+    "name": "gallery-view",
+    "src": "book/card-pose-read-once/views/gallery-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/card-pose-read-once/views/index.ts?raw": {
+    "file": "assets/views-BBqIK52X.js",
+    "name": "views",
+    "src": "book/card-pose-read-once/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/example.ts": {
+    "file": "assets/example-C44W3UE9.js",
+    "name": "example",
+    "src": "book/carry-over-cannon/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/example.ts?raw": {
+    "file": "assets/example-ng8xcYlF.js",
+    "name": "example",
+    "src": "book/carry-over-cannon/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/main.ts?raw": {
+    "file": "assets/main-BeoshmHH.js",
+    "name": "main",
+    "src": "book/carry-over-cannon/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/models/cannon-model.ts?raw": {
+    "file": "assets/cannon-model-B2MHOMdh.js",
+    "name": "cannon-model",
+    "src": "book/carry-over-cannon/models/cannon-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/models/carry-over-cannon-model.ts?raw": {
+    "file": "assets/carry-over-cannon-model-J6rQxNPg.js",
+    "name": "carry-over-cannon-model",
+    "src": "book/carry-over-cannon/models/carry-over-cannon-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/models/index.ts?raw": {
+    "file": "assets/models-DPhCmaXY.js",
+    "name": "models",
+    "src": "book/carry-over-cannon/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/views/cannon-row-view.ts?raw": {
+    "file": "assets/cannon-row-view-BDLySIgF.js",
+    "name": "cannon-row-view",
+    "src": "book/carry-over-cannon/views/cannon-row-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/views/index.ts?raw": {
+    "file": "assets/views-BfmNv50i.js",
+    "name": "views",
+    "src": "book/carry-over-cannon/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/views/legend-view.ts?raw": {
+    "file": "assets/legend-view-CPkZJ-pO.js",
+    "name": "legend-view",
+    "src": "book/carry-over-cannon/views/legend-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/carry-over-cannon/views/step-picker-view.ts?raw": {
+    "file": "assets/step-picker-view-B4t8-52i.js",
+    "name": "step-picker-view",
+    "src": "book/carry-over-cannon/views/step-picker-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/data/index.ts?raw": {
+    "file": "assets/data-C65uH2bg.js",
+    "name": "data",
+    "src": "book/cat-in-tiles/data/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/data/maze-layout.ts?raw": {
+    "file": "assets/maze-layout-BDVavzzc.js",
+    "name": "maze-layout",
+    "src": "book/cat-in-tiles/data/maze-layout.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/example.ts": {
+    "file": "assets/example-rN8Up_Ss.js",
+    "name": "example",
+    "src": "book/cat-in-tiles/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/example.ts?raw": {
+    "file": "assets/example-DIzPuvjN.js",
+    "name": "example",
+    "src": "book/cat-in-tiles/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/main.ts?raw": {
+    "file": "assets/main-BgwkMsdP.js",
+    "name": "main",
+    "src": "book/cat-in-tiles/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/models/cat-model.ts?raw": {
+    "file": "assets/cat-model-DQVXzkv4.js",
+    "name": "cat-model",
+    "src": "book/cat-in-tiles/models/cat-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/models/index.ts?raw": {
+    "file": "assets/models-DmlPvb4G.js",
+    "name": "models",
+    "src": "book/cat-in-tiles/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/views/cat-view.ts?raw": {
+    "file": "assets/cat-view-DtuyhaLw.js",
+    "name": "cat-view",
+    "src": "book/cat-in-tiles/views/cat-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/views/index.ts?raw": {
+    "file": "assets/views-COiAhwHV.js",
+    "name": "views",
+    "src": "book/cat-in-tiles/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/views/maze-view.ts?raw": {
+    "file": "assets/maze-view-CAAydy66.js",
+    "name": "maze-view",
+    "src": "book/cat-in-tiles/views/maze-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/views/position-view.ts?raw": {
+    "file": "assets/position-view-Cxn5MN9Z.js",
+    "name": "position-view",
+    "src": "book/cat-in-tiles/views/position-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/cat-in-tiles/views/tile-size.ts?raw": {
+    "file": "assets/tile-size-CYfFvgz0.js",
+    "name": "tile-size",
+    "src": "book/cat-in-tiles/views/tile-size.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/example.ts": {
+    "file": "assets/example-BHx-BrL0.js",
+    "name": "example",
+    "src": "book/chest-that-waits/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/example.ts?raw": {
+    "file": "assets/example-DLugZhDM.js",
+    "name": "example",
+    "src": "book/chest-that-waits/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/main.ts?raw": {
+    "file": "assets/main-DCUPdp1r.js",
+    "name": "main",
+    "src": "book/chest-that-waits/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/models/chest-model.ts?raw": {
+    "file": "assets/chest-model-mTcqzqs9.js",
+    "name": "chest-model",
+    "src": "book/chest-that-waits/models/chest-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/models/index.ts?raw": {
+    "file": "assets/models-OsNGR51j.js",
+    "name": "models",
+    "src": "book/chest-that-waits/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/views/button-view.ts?raw": {
+    "file": "assets/button-view-B5I_jsxT.js",
+    "name": "button-view",
+    "src": "book/chest-that-waits/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/views/chest-view.ts?raw": {
+    "file": "assets/chest-view-D-fbtpGS.js",
+    "name": "chest-view",
+    "src": "book/chest-that-waits/views/chest-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/views/index.ts?raw": {
+    "file": "assets/views-Bz_S7UeF.js",
+    "name": "views",
+    "src": "book/chest-that-waits/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/chest-that-waits/views/phase-readout-view.ts?raw": {
+    "file": "assets/phase-readout-view-BWefJ8Y_.js",
+    "name": "phase-readout-view",
+    "src": "book/chest-that-waits/views/phase-readout-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/example.ts": {
+    "file": "assets/example-CAdnJukl.js",
+    "name": "example",
+    "src": "book/composed-grid-game-minimap/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/example.ts?raw": {
+    "file": "assets/example-b9c2093C.js",
+    "name": "example",
+    "src": "book/composed-grid-game-minimap/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/main.ts?raw": {
+    "file": "assets/main-DXKXwRYv.js",
+    "name": "main",
+    "src": "book/composed-grid-game-minimap/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/models/game-model.ts?raw": {
+    "file": "assets/game-model-DF_J8z3n.js",
+    "name": "game-model",
+    "src": "book/composed-grid-game-minimap/models/game-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/models/grid-model.ts?raw": {
+    "file": "assets/grid-model-BSuDjqPN.js",
+    "name": "grid-model",
+    "src": "book/composed-grid-game-minimap/models/grid-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/models/index.ts?raw": {
+    "file": "assets/models-lqfIOTXZ.js",
+    "name": "models",
+    "src": "book/composed-grid-game-minimap/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/models/player-model.ts?raw": {
+    "file": "assets/player-model-Q_-gimHA.js",
+    "name": "player-model",
+    "src": "book/composed-grid-game-minimap/models/player-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/dots-view.tsx?raw": {
+    "file": "assets/dots-view-5k4OsY98.js",
+    "name": "dots-view",
+    "src": "book/composed-grid-game-minimap/views/dots-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/game-view.tsx?raw": {
+    "file": "assets/game-view-DjN3LS2a.js",
+    "name": "game-view",
+    "src": "book/composed-grid-game-minimap/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/hud-view.tsx?raw": {
+    "file": "assets/hud-view-BCbcx0Y_.js",
+    "name": "hud-view",
+    "src": "book/composed-grid-game-minimap/views/hud-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/index.ts?raw": {
+    "file": "assets/views-CKSleweU.js",
+    "name": "views",
+    "src": "book/composed-grid-game-minimap/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/keyboard-input-view.ts?raw": {
+    "file": "assets/keyboard-input-view-BEiivlCf.js",
+    "name": "keyboard-input-view",
+    "src": "book/composed-grid-game-minimap/views/keyboard-input-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/lives-view.tsx?raw": {
+    "file": "assets/lives-view-DoVimHVO.js",
+    "name": "lives-view",
+    "src": "book/composed-grid-game-minimap/views/lives-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/minimap-view.tsx?raw": {
+    "file": "assets/minimap-view-NOEMIYXx.js",
+    "name": "minimap-view",
+    "src": "book/composed-grid-game-minimap/views/minimap-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/score-label-view.tsx?raw": {
+    "file": "assets/score-label-view-DLebiLk1.js",
+    "name": "score-label-view",
+    "src": "book/composed-grid-game-minimap/views/score-label-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/ship-view.tsx?raw": {
+    "file": "assets/ship-view-DERFGU87.js",
+    "name": "ship-view",
+    "src": "book/composed-grid-game-minimap/views/ship-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/spikes-view.tsx?raw": {
+    "file": "assets/spikes-view-C1dgYfBu.js",
+    "name": "spikes-view",
+    "src": "book/composed-grid-game-minimap/views/spikes-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/toggle-bar-view.tsx?raw": {
+    "file": "assets/toggle-bar-view-BB6hypk0.js",
+    "name": "toggle-bar-view",
+    "src": "book/composed-grid-game-minimap/views/toggle-bar-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/view-constants.ts?raw": {
+    "file": "assets/view-constants-C2-G7KIq.js",
+    "name": "view-constants",
+    "src": "book/composed-grid-game-minimap/views/view-constants.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game-minimap/views/walls-view.tsx?raw": {
+    "file": "assets/walls-view-BixFerN1.js",
+    "name": "walls-view",
+    "src": "book/composed-grid-game-minimap/views/walls-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/example.ts": {
+    "file": "assets/example-B1l1Tfyp.js",
+    "name": "example",
+    "src": "book/composed-grid-game/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/example.ts?raw": {
+    "file": "assets/example-DRVhx5zs.js",
+    "name": "example",
+    "src": "book/composed-grid-game/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/main.ts?raw": {
+    "file": "assets/main-B8UJv-CD.js",
+    "name": "main",
+    "src": "book/composed-grid-game/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/models/game-model.ts?raw": {
+    "file": "assets/game-model-CqY6gnxh.js",
+    "name": "game-model",
+    "src": "book/composed-grid-game/models/game-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/models/grid-model.ts?raw": {
+    "file": "assets/grid-model-CCequCMd.js",
+    "name": "grid-model",
+    "src": "book/composed-grid-game/models/grid-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/models/index.ts?raw": {
+    "file": "assets/models-DSQWWhxV.js",
+    "name": "models",
+    "src": "book/composed-grid-game/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/models/player-model.ts?raw": {
+    "file": "assets/player-model-iQ1RTvys.js",
+    "name": "player-model",
+    "src": "book/composed-grid-game/models/player-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/dots-view.tsx?raw": {
+    "file": "assets/dots-view-CWhxiN8Q.js",
+    "name": "dots-view",
+    "src": "book/composed-grid-game/views/dots-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/game-view.tsx?raw": {
+    "file": "assets/game-view-lmQRvL22.js",
+    "name": "game-view",
+    "src": "book/composed-grid-game/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/hud-view.tsx?raw": {
+    "file": "assets/hud-view-Cj8A0wWW.js",
+    "name": "hud-view",
+    "src": "book/composed-grid-game/views/hud-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/index.ts?raw": {
+    "file": "assets/views-DLkPEmos.js",
+    "name": "views",
+    "src": "book/composed-grid-game/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/keyboard-input-view.ts?raw": {
+    "file": "assets/keyboard-input-view-h5gghQ5i.js",
+    "name": "keyboard-input-view",
+    "src": "book/composed-grid-game/views/keyboard-input-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/lives-view.tsx?raw": {
+    "file": "assets/lives-view-Dcso5CSs.js",
+    "name": "lives-view",
+    "src": "book/composed-grid-game/views/lives-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/score-label-view.tsx?raw": {
+    "file": "assets/score-label-view-CoEL7x_W.js",
+    "name": "score-label-view",
+    "src": "book/composed-grid-game/views/score-label-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/ship-view.tsx?raw": {
+    "file": "assets/ship-view-lplU8Cea.js",
+    "name": "ship-view",
+    "src": "book/composed-grid-game/views/ship-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/spikes-view.tsx?raw": {
+    "file": "assets/spikes-view-BA3WAnFn.js",
+    "name": "spikes-view",
+    "src": "book/composed-grid-game/views/spikes-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/toggle-bar-view.tsx?raw": {
+    "file": "assets/toggle-bar-view-BfEqJTXX.js",
+    "name": "toggle-bar-view",
+    "src": "book/composed-grid-game/views/toggle-bar-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/view-constants.ts?raw": {
+    "file": "assets/view-constants-CJW6ON8Y.js",
+    "name": "view-constants",
+    "src": "book/composed-grid-game/views/view-constants.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/composed-grid-game/views/walls-view.tsx?raw": {
+    "file": "assets/walls-view-DxM6NCPl.js",
+    "name": "walls-view",
+    "src": "book/composed-grid-game/views/walls-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/example.ts": {
+    "file": "assets/example-B3XU7ZV0.js",
+    "name": "example",
+    "src": "book/countdown-ticks/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/example.ts?raw": {
+    "file": "assets/example-C0MgzYhU.js",
+    "name": "example",
+    "src": "book/countdown-ticks/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/main.ts?raw": {
+    "file": "assets/main-CeBk5WYp.js",
+    "name": "main",
+    "src": "book/countdown-ticks/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/models/countdown-model.ts?raw": {
+    "file": "assets/countdown-model-DrGBeMXo.js",
+    "name": "countdown-model",
+    "src": "book/countdown-ticks/models/countdown-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/models/index.ts?raw": {
+    "file": "assets/models-HCi-Jm2m.js",
+    "name": "models",
+    "src": "book/countdown-ticks/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/views/countdown-view.ts?raw": {
+    "file": "assets/countdown-view-DLwkUFZj.js",
+    "name": "countdown-view",
+    "src": "book/countdown-ticks/views/countdown-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/countdown-ticks/views/index.ts?raw": {
+    "file": "assets/views-BHVzdh2K.js",
+    "name": "views",
+    "src": "book/countdown-ticks/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/example.ts": {
+    "file": "assets/example-q3rfSKEr.js",
+    "name": "example",
+    "src": "book/delta-cap/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/example.ts?raw": {
+    "file": "assets/example-CMQ82Ala.js",
+    "name": "example",
+    "src": "book/delta-cap/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/main.ts?raw": {
+    "file": "assets/main-B_XhOriG.js",
+    "name": "main",
+    "src": "book/delta-cap/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-Bcq7q7MQ.js",
+    "name": "ball-model",
+    "src": "book/delta-cap/models/ball-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/models/index.ts?raw": {
+    "file": "assets/models-MDvKsbxo.js",
+    "name": "models",
+    "src": "book/delta-cap/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/views/button-view.ts?raw": {
+    "file": "assets/button-view-VgLnLzcx.js",
+    "name": "button-view",
+    "src": "book/delta-cap/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/views/index.ts?raw": {
+    "file": "assets/views-DpkWRuto.js",
+    "name": "views",
+    "src": "book/delta-cap/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/delta-cap/views/lane-view.ts?raw": {
+    "file": "assets/lane-view-CePnaxWL.js",
+    "name": "lane-view",
+    "src": "book/delta-cap/views/lane-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/example.ts": {
+    "file": "assets/example-CFlJK06M.js",
+    "name": "example",
+    "src": "book/digger-stand-ins/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/example.ts?raw": {
+    "file": "assets/example-DJXp1u_k.js",
+    "name": "example",
+    "src": "book/digger-stand-ins/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/main.ts?raw": {
+    "file": "assets/main-CbgUjkna.js",
+    "name": "main",
+    "src": "book/digger-stand-ins/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/models/digger-model.ts?raw": {
+    "file": "assets/digger-model-C1sdA6ft.js",
+    "name": "digger-model",
+    "src": "book/digger-stand-ins/models/digger-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/models/index.ts?raw": {
+    "file": "assets/models-BAzo0581.js",
+    "name": "models",
+    "src": "book/digger-stand-ins/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/models/test-run-model.ts?raw": {
+    "file": "assets/test-run-model-C63_Q7Oh.js",
+    "name": "test-run-model",
+    "src": "book/digger-stand-ins/models/test-run-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/views/digger-view.ts?raw": {
+    "file": "assets/digger-view-DMyQCgor.js",
+    "name": "digger-view",
+    "src": "book/digger-stand-ins/views/digger-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/views/field-view.ts?raw": {
+    "file": "assets/field-view-Cvjjef5v.js",
+    "name": "field-view",
+    "src": "book/digger-stand-ins/views/field-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/views/index.ts?raw": {
+    "file": "assets/views-BVBGm9pM.js",
+    "name": "views",
+    "src": "book/digger-stand-ins/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-stand-ins/views/test-run-view.ts?raw": {
+    "file": "assets/test-run-view-CYzu-dWU.js",
+    "name": "test-run-view",
+    "src": "book/digger-stand-ins/views/test-run-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/example.ts": {
+    "file": "assets/example-BOsNLFYy.js",
+    "name": "example",
+    "src": "book/digger-timeline/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/example.ts?raw": {
+    "file": "assets/example-C3k88rM0.js",
+    "name": "example",
+    "src": "book/digger-timeline/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/main.ts?raw": {
+    "file": "assets/main-DdFKfXRC.js",
+    "name": "main",
+    "src": "book/digger-timeline/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/models/digger-model.ts?raw": {
+    "file": "assets/digger-model-juRCCk4X.js",
+    "name": "digger-model",
+    "src": "book/digger-timeline/models/digger-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/models/index.ts?raw": {
+    "file": "assets/models-DsQ93-mF.js",
+    "name": "models",
+    "src": "book/digger-timeline/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/views/field-view.ts?raw": {
+    "file": "assets/field-view-DRT6KyEe.js",
+    "name": "field-view",
+    "src": "book/digger-timeline/views/field-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/digger-timeline/views/index.ts?raw": {
+    "file": "assets/views-1YVaDVw2.js",
+    "name": "views",
+    "src": "book/digger-timeline/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/example.ts": {
+    "file": "assets/example-dANhDpmK.js",
+    "name": "example",
+    "src": "book/door-slide/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/example.ts?raw": {
+    "file": "assets/example-B7pupy78.js",
+    "name": "example",
+    "src": "book/door-slide/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/main.ts?raw": {
+    "file": "assets/main-BjVNogcX.js",
+    "name": "main",
+    "src": "book/door-slide/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/models/door-model.ts?raw": {
+    "file": "assets/door-model-Ck4oU8sW.js",
+    "name": "door-model",
+    "src": "book/door-slide/models/door-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/models/index.ts?raw": {
+    "file": "assets/models-C4jblw7R.js",
+    "name": "models",
+    "src": "book/door-slide/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/views/corridor-view.ts?raw": {
+    "file": "assets/corridor-view-CLy5sOvb.js",
+    "name": "corridor-view",
+    "src": "book/door-slide/views/corridor-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/views/door-view.ts?raw": {
+    "file": "assets/door-view-CMOX19J-.js",
+    "name": "door-view",
+    "src": "book/door-slide/views/door-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/views/draw-door-panel.ts?raw": {
+    "file": "assets/draw-door-panel-BaM8CMpD.js",
+    "name": "draw-door-panel",
+    "src": "book/door-slide/views/draw-door-panel.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/views/index.ts?raw": {
+    "file": "assets/views-bMjtI-Yh.js",
+    "name": "views",
+    "src": "book/door-slide/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/door-slide/views/snapping-door-view.ts?raw": {
+    "file": "assets/snapping-door-view-BkIbastL.js",
+    "name": "snapping-door-view",
+    "src": "book/door-slide/views/snapping-door-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/example.ts": {
+    "file": "assets/example-D_UACHTu.js",
+    "name": "example",
+    "src": "book/dug-tiles-refresh/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/example.ts?raw": {
+    "file": "assets/example-C4M876j7.js",
+    "name": "example",
+    "src": "book/dug-tiles-refresh/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/main.ts?raw": {
+    "file": "assets/main-B0rVAqRE.js",
+    "name": "main",
+    "src": "book/dug-tiles-refresh/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/meter/frame-meter.ts?raw": {
+    "file": "assets/frame-meter-7v01haBh.js",
+    "name": "frame-meter",
+    "src": "book/dug-tiles-refresh/meter/frame-meter.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/meter/index.ts?raw": {
+    "file": "assets/meter-CLnawMXz.js",
+    "name": "meter",
+    "src": "book/dug-tiles-refresh/meter/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/models/field-model.ts?raw": {
+    "file": "assets/field-model-B8O9nAxf.js",
+    "name": "field-model",
+    "src": "book/dug-tiles-refresh/models/field-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/models/index.ts?raw": {
+    "file": "assets/models-BikCT3jk.js",
+    "name": "models",
+    "src": "book/dug-tiles-refresh/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/models/seeded-random.ts?raw": {
+    "file": "assets/seeded-random-DCn7jzVy.js",
+    "name": "seeded-random",
+    "src": "book/dug-tiles-refresh/models/seeded-random.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/views/diggers-view.ts?raw": {
+    "file": "assets/diggers-view-C_Wy31JO.js",
+    "name": "diggers-view",
+    "src": "book/dug-tiles-refresh/views/diggers-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/views/index.ts?raw": {
+    "file": "assets/views-BY_XSqFQ.js",
+    "name": "views",
+    "src": "book/dug-tiles-refresh/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/views/meter-view.ts?raw": {
+    "file": "assets/meter-view-0mkG2cJi.js",
+    "name": "meter-view",
+    "src": "book/dug-tiles-refresh/views/meter-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/dug-tiles-refresh/views/tile-grid-view.ts?raw": {
+    "file": "assets/tile-grid-view-Dt8R1j2_.js",
+    "name": "tile-grid-view",
+    "src": "book/dug-tiles-refresh/views/tile-grid-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/example.ts": {
+    "file": "assets/example-Dy_dkhMy.js",
+    "name": "example",
+    "src": "book/first-game-two-views/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/example.ts?raw": {
+    "file": "assets/example-DcG15IFn.js",
+    "name": "example",
+    "src": "book/first-game-two-views/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/main.ts?raw": {
+    "file": "assets/main-CZue2uks.js",
+    "name": "main",
+    "src": "book/first-game-two-views/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-p8m2bQVk.js",
+    "name": "ball-model",
+    "src": "book/first-game-two-views/models/ball-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/models/index.ts?raw": {
+    "file": "assets/models-B0luCuzO.js",
+    "name": "models",
+    "src": "book/first-game-two-views/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/views/ball-view.ts?raw": {
+    "file": "assets/ball-view-DGA4hvKK.js",
+    "name": "ball-view",
+    "src": "book/first-game-two-views/views/ball-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/views/height-view.ts?raw": {
+    "file": "assets/height-view-DekzTLAh.js",
+    "name": "height-view",
+    "src": "book/first-game-two-views/views/height-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game-two-views/views/index.ts?raw": {
+    "file": "assets/views-DciTtamR.js",
+    "name": "views",
+    "src": "book/first-game-two-views/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/example.ts": {
+    "file": "assets/example-CBPCM-hq.js",
+    "name": "example",
+    "src": "book/first-game/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/first-game/example.ts?raw": {
+    "file": "assets/example-jl9vVX6h.js",
+    "name": "example",
+    "src": "book/first-game/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/main.ts?raw": {
+    "file": "assets/main-Bc8MIAIf.js",
+    "name": "main",
+    "src": "book/first-game/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-DwRD2P8P.js",
+    "name": "ball-model",
+    "src": "book/first-game/models/ball-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/models/index.ts?raw": {
+    "file": "assets/models-CWJBeky6.js",
+    "name": "models",
+    "src": "book/first-game/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/views/ball-view.ts?raw": {
+    "file": "assets/ball-view-DRqyiqNz.js",
+    "name": "ball-view",
+    "src": "book/first-game/views/ball-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/first-game/views/index.ts?raw": {
+    "file": "assets/views-Dqz0uRtL.js",
+    "name": "views",
+    "src": "book/first-game/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/example.ts": {
+    "file": "assets/example-bkTkxaMX.js",
+    "name": "example",
+    "src": "book/grid-read-once/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/example.ts?raw": {
+    "file": "assets/example-C2YmzjAc.js",
+    "name": "example",
+    "src": "book/grid-read-once/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/main.ts?raw": {
+    "file": "assets/main-CFPm-TGG.js",
+    "name": "main",
+    "src": "book/grid-read-once/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/models/index.ts?raw": {
+    "file": "assets/models-C_-SXcEg.js",
+    "name": "models",
+    "src": "book/grid-read-once/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/models/level-model.ts?raw": {
+    "file": "assets/level-model-BpeQmROo.js",
+    "name": "level-model",
+    "src": "book/grid-read-once/models/level-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/views/bad-view.ts?raw": {
+    "file": "assets/bad-view-DuWtx_aP.js",
+    "name": "bad-view",
+    "src": "book/grid-read-once/views/bad-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/views/draw-grid.ts?raw": {
+    "file": "assets/draw-grid-COufPT98.js",
+    "name": "draw-grid",
+    "src": "book/grid-read-once/views/draw-grid.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/views/good-view.ts?raw": {
+    "file": "assets/good-view-DC2_RsDF.js",
+    "name": "good-view",
+    "src": "book/grid-read-once/views/good-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/views/index.ts?raw": {
+    "file": "assets/views-B9m-pbb6.js",
+    "name": "views",
+    "src": "book/grid-read-once/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/grid-read-once/views/level-view.ts?raw": {
+    "file": "assets/level-view-AvqEsOfw.js",
+    "name": "level-view",
+    "src": "book/grid-read-once/views/level-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/example.ts": {
+    "file": "assets/example-DW5qMWa1.js",
+    "name": "example",
+    "src": "book/hand-state-by-id/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/example.ts?raw": {
+    "file": "assets/example-DVuJOzMk.js",
+    "name": "example",
+    "src": "book/hand-state-by-id/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/main.ts?raw": {
+    "file": "assets/main-og3iHPpV.js",
+    "name": "main",
+    "src": "book/hand-state-by-id/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/models/hand-model.ts?raw": {
+    "file": "assets/hand-model-Cm1Y2znS.js",
+    "name": "hand-model",
+    "src": "book/hand-state-by-id/models/hand-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/models/index.ts?raw": {
+    "file": "assets/models-CxOIcr9N.js",
+    "name": "models",
+    "src": "book/hand-state-by-id/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/views/button-view.tsx?raw": {
+    "file": "assets/button-view-DcAxiItS.js",
+    "name": "button-view",
+    "src": "book/hand-state-by-id/views/button-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/views/card-view.tsx?raw": {
+    "file": "assets/card-view-C8L3vUqI.js",
+    "name": "card-view",
+    "src": "book/hand-state-by-id/views/card-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/views/hand-view-model.ts?raw": {
+    "file": "assets/hand-view-model-BMdZpumh.js",
+    "name": "hand-view-model",
+    "src": "book/hand-state-by-id/views/hand-view-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/views/hand-view.tsx?raw": {
+    "file": "assets/hand-view-B0VcmDZP.js",
+    "name": "hand-view",
+    "src": "book/hand-state-by-id/views/hand-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-id/views/index.ts?raw": {
+    "file": "assets/views-C6v67ix5.js",
+    "name": "views",
+    "src": "book/hand-state-by-id/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/example.ts": {
+    "file": "assets/example-CLe5A-aS.js",
+    "name": "example",
+    "src": "book/hand-state-by-slot/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/example.ts?raw": {
+    "file": "assets/example-6nKIj2iZ.js",
+    "name": "example",
+    "src": "book/hand-state-by-slot/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/main.ts?raw": {
+    "file": "assets/main-De08TQQx.js",
+    "name": "main",
+    "src": "book/hand-state-by-slot/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/models/hand-model.ts?raw": {
+    "file": "assets/hand-model-D9p_9Mv6.js",
+    "name": "hand-model",
+    "src": "book/hand-state-by-slot/models/hand-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/models/index.ts?raw": {
+    "file": "assets/models-B15OkgJt.js",
+    "name": "models",
+    "src": "book/hand-state-by-slot/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/views/button-view.tsx?raw": {
+    "file": "assets/button-view-CwEwveub.js",
+    "name": "button-view",
+    "src": "book/hand-state-by-slot/views/button-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/views/card-view.tsx?raw": {
+    "file": "assets/card-view-BI6si0od.js",
+    "name": "card-view",
+    "src": "book/hand-state-by-slot/views/card-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/views/hand-view-model.ts?raw": {
+    "file": "assets/hand-view-model-rXDJjzDn.js",
+    "name": "hand-view-model",
+    "src": "book/hand-state-by-slot/views/hand-view-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/views/hand-view.tsx?raw": {
+    "file": "assets/hand-view-DQrGIxyz.js",
+    "name": "hand-view",
+    "src": "book/hand-state-by-slot/views/hand-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-by-slot/views/index.ts?raw": {
+    "file": "assets/views-Dc_aisFs.js",
+    "name": "views",
+    "src": "book/hand-state-by-slot/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/example.ts": {
+    "file": "assets/example-GSnFGJfI.js",
+    "name": "example",
+    "src": "book/hand-state-in-slots/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/example.ts?raw": {
+    "file": "assets/example-B8bXxSAq.js",
+    "name": "example",
+    "src": "book/hand-state-in-slots/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/main.ts?raw": {
+    "file": "assets/main-DnZnxN4Y.js",
+    "name": "main",
+    "src": "book/hand-state-in-slots/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/models/hand-model.ts?raw": {
+    "file": "assets/hand-model-D7qAFX6x.js",
+    "name": "hand-model",
+    "src": "book/hand-state-in-slots/models/hand-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/models/index.ts?raw": {
+    "file": "assets/models-3DXwrcTP.js",
+    "name": "models",
+    "src": "book/hand-state-in-slots/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/views/button-view.tsx?raw": {
+    "file": "assets/button-view-JSPHPY6Z.js",
+    "name": "button-view",
+    "src": "book/hand-state-in-slots/views/button-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/views/card-view.tsx?raw": {
+    "file": "assets/card-view-DPsnUv1h.js",
+    "name": "card-view",
+    "src": "book/hand-state-in-slots/views/card-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/views/hand-view.tsx?raw": {
+    "file": "assets/hand-view-BJ9geX0u.js",
+    "name": "hand-view",
+    "src": "book/hand-state-in-slots/views/hand-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/hand-state-in-slots/views/index.ts?raw": {
+    "file": "assets/views-D5rAeQEm.js",
+    "name": "views",
+    "src": "book/hand-state-in-slots/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/example.ts": {
+    "file": "assets/example-Bo3GFU9P.js",
+    "name": "example",
+    "src": "book/jsx-card-on-refresh/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/example.ts?raw": {
+    "file": "assets/example-Brr6Uz4p.js",
+    "name": "example",
+    "src": "book/jsx-card-on-refresh/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/main.ts?raw": {
+    "file": "assets/main-BDctL8aK.js",
+    "name": "main",
+    "src": "book/jsx-card-on-refresh/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/models/index.ts?raw": {
+    "file": "assets/models-Dd85DRbe.js",
+    "name": "models",
+    "src": "book/jsx-card-on-refresh/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/models/turn-order-model.ts?raw": {
+    "file": "assets/turn-order-model-CCiTRbwI.js",
+    "name": "turn-order-model",
+    "src": "book/jsx-card-on-refresh/models/turn-order-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/views/card-view.tsx?raw": {
+    "file": "assets/card-view-zHqIhDTM.js",
+    "name": "card-view",
+    "src": "book/jsx-card-on-refresh/views/card-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/views/index.ts?raw": {
+    "file": "assets/views-REFhHitk.js",
+    "name": "views",
+    "src": "book/jsx-card-on-refresh/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-card-on-refresh/views/table-view.tsx?raw": {
+    "file": "assets/table-view-DmmHHGeA.js",
+    "name": "table-view",
+    "src": "book/jsx-card-on-refresh/views/table-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/example.ts": {
+    "file": "assets/example-DWuOz0BK.js",
+    "name": "example",
+    "src": "book/jsx-ship-shield/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/example.ts?raw": {
+    "file": "assets/example--k2pB6jP.js",
+    "name": "example",
+    "src": "book/jsx-ship-shield/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/main.ts?raw": {
+    "file": "assets/main-Dqc9tlXw.js",
+    "name": "main",
+    "src": "book/jsx-ship-shield/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/models/index.ts?raw": {
+    "file": "assets/models-Bphp4VIg.js",
+    "name": "models",
+    "src": "book/jsx-ship-shield/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/models/ship-model.ts?raw": {
+    "file": "assets/ship-model-bJjOaF8F.js",
+    "name": "ship-model",
+    "src": "book/jsx-ship-shield/models/ship-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/views/game-view.tsx?raw": {
+    "file": "assets/game-view-D4wuMXC2.js",
+    "name": "game-view",
+    "src": "book/jsx-ship-shield/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/views/index.ts?raw": {
+    "file": "assets/views-CK8ZcSYu.js",
+    "name": "views",
+    "src": "book/jsx-ship-shield/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/views/ship-view.tsx?raw": {
+    "file": "assets/ship-view-G1iKPTy2.js",
+    "name": "ship-view",
+    "src": "book/jsx-ship-shield/views/ship-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/jsx-ship-shield/views/textures.ts?raw": {
+    "file": "assets/textures-Dh6j3Ao_.js",
+    "name": "textures",
+    "src": "book/jsx-ship-shield/views/textures.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/example.ts": {
+    "file": "assets/example-BbsG7w7v.js",
+    "name": "example",
+    "src": "book/lift-in-three-views/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/example.ts?raw": {
+    "file": "assets/example-wllQ2Bsl.js",
+    "name": "example",
+    "src": "book/lift-in-three-views/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/main.ts?raw": {
+    "file": "assets/main-C0sFWabF.js",
+    "name": "main",
+    "src": "book/lift-in-three-views/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/models/index.ts?raw": {
+    "file": "assets/models-DvdO9Tof.js",
+    "name": "models",
+    "src": "book/lift-in-three-views/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/models/lift-model.ts?raw": {
+    "file": "assets/lift-model-C4fIeld7.js",
+    "name": "lift-model",
+    "src": "book/lift-in-three-views/models/lift-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/views/dial-view.ts?raw": {
+    "file": "assets/dial-view-MU_o85I5.js",
+    "name": "dial-view",
+    "src": "book/lift-in-three-views/views/dial-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/views/index.ts?raw": {
+    "file": "assets/views-CYujw0Nn.js",
+    "name": "views",
+    "src": "book/lift-in-three-views/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/views/lift-windows-view.ts?raw": {
+    "file": "assets/lift-windows-view-C6daNwgM.js",
+    "name": "lift-windows-view",
+    "src": "book/lift-in-three-views/views/lift-windows-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/views/panel-view.ts?raw": {
+    "file": "assets/panel-view-Df5j4RxN.js",
+    "name": "panel-view",
+    "src": "book/lift-in-three-views/views/panel-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lift-in-three-views/views/shaft-view.ts?raw": {
+    "file": "assets/shaft-view-CiWe8F-r.js",
+    "name": "shaft-view",
+    "src": "book/lift-in-three-views/views/shaft-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/example.ts": {
+    "file": "assets/example-93pd0ncS.js",
+    "name": "example",
+    "src": "book/list-bullet-slots/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/example.ts?raw": {
+    "file": "assets/example-iNxVbfwZ.js",
+    "name": "example",
+    "src": "book/list-bullet-slots/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/main.ts?raw": {
+    "file": "assets/main-Am8QM9dj.js",
+    "name": "main",
+    "src": "book/list-bullet-slots/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/models/index.ts?raw": {
+    "file": "assets/models-CJBjdwRX.js",
+    "name": "models",
+    "src": "book/list-bullet-slots/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/models/shooter-model.ts?raw": {
+    "file": "assets/shooter-model-0BPrmFm0.js",
+    "name": "shooter-model",
+    "src": "book/list-bullet-slots/models/shooter-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/views/bullet-view.tsx?raw": {
+    "file": "assets/bullet-view-BO0LkEf3.js",
+    "name": "bullet-view",
+    "src": "book/list-bullet-slots/views/bullet-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/views/index.ts?raw": {
+    "file": "assets/views-Cdjxj1zm.js",
+    "name": "views",
+    "src": "book/list-bullet-slots/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/views/ship-view.tsx?raw": {
+    "file": "assets/ship-view-AmfF1lhJ.js",
+    "name": "ship-view",
+    "src": "book/list-bullet-slots/views/ship-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-bullet-slots/views/shooter-view.tsx?raw": {
+    "file": "assets/shooter-view-0t7B0n_4.js",
+    "name": "shooter-view",
+    "src": "book/list-bullet-slots/views/shooter-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/example.ts": {
+    "file": "assets/example-BAuDhnrP.js",
+    "name": "example",
+    "src": "book/list-mixed-enemies/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/example.ts?raw": {
+    "file": "assets/example-X06JWTwC.js",
+    "name": "example",
+    "src": "book/list-mixed-enemies/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/main.ts?raw": {
+    "file": "assets/main-s_vluaso.js",
+    "name": "main",
+    "src": "book/list-mixed-enemies/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/models/index.ts?raw": {
+    "file": "assets/models-D7Crg3Xt.js",
+    "name": "models",
+    "src": "book/list-mixed-enemies/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/models/sky-model.ts?raw": {
+    "file": "assets/sky-model-BvJDEt5g.js",
+    "name": "sky-model",
+    "src": "book/list-mixed-enemies/models/sky-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/views/asteroid-shape.tsx?raw": {
+    "file": "assets/asteroid-shape-BGfZu8_D.js",
+    "name": "asteroid-shape",
+    "src": "book/list-mixed-enemies/views/asteroid-shape.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/views/index.ts?raw": {
+    "file": "assets/views-BiC50N6F.js",
+    "name": "views",
+    "src": "book/list-mixed-enemies/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/views/sky-view.tsx?raw": {
+    "file": "assets/sky-view-xduePWQK.js",
+    "name": "sky-view",
+    "src": "book/list-mixed-enemies/views/sky-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/list-mixed-enemies/views/textures.ts?raw": {
+    "file": "assets/textures-oHZit-6Y.js",
+    "name": "textures",
+    "src": "book/list-mixed-enemies/views/textures.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/example.ts": {
+    "file": "assets/example-CZHieaeR.js",
+    "name": "example",
+    "src": "book/lives-view-bindings/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/example.ts?raw": {
+    "file": "assets/example-B0RmoSyN.js",
+    "name": "example",
+    "src": "book/lives-view-bindings/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/main.ts?raw": {
+    "file": "assets/main-Bo32C8eE.js",
+    "name": "main",
+    "src": "book/lives-view-bindings/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/models/game-model.ts?raw": {
+    "file": "assets/game-model-z_ay-dE6.js",
+    "name": "game-model",
+    "src": "book/lives-view-bindings/models/game-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/models/index.ts?raw": {
+    "file": "assets/models-DngUarKQ.js",
+    "name": "models",
+    "src": "book/lives-view-bindings/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/models/ship-model.ts?raw": {
+    "file": "assets/ship-model-mO6F1kyp.js",
+    "name": "ship-model",
+    "src": "book/lives-view-bindings/models/ship-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/views/game-view.ts?raw": {
+    "file": "assets/game-view-6Bp8fF62.js",
+    "name": "game-view",
+    "src": "book/lives-view-bindings/views/game-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/views/index.ts?raw": {
+    "file": "assets/views-Bez6zANe.js",
+    "name": "views",
+    "src": "book/lives-view-bindings/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/lives-view-bindings/views/lives-view.ts?raw": {
+    "file": "assets/lives-view-CvtL4ZBF.js",
+    "name": "lives-view",
+    "src": "book/lives-view-bindings/views/lives-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/example.ts": {
+    "file": "assets/example-DShWDmzV.js",
+    "name": "example",
+    "src": "book/match-celebration/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/example.ts?raw": {
+    "file": "assets/example-Eq34p3tW.js",
+    "name": "example",
+    "src": "book/match-celebration/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/main.ts?raw": {
+    "file": "assets/main-B0wz_Evh.js",
+    "name": "main",
+    "src": "book/match-celebration/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/models/board-model.ts?raw": {
+    "file": "assets/board-model-BMOFPxnu.js",
+    "name": "board-model",
+    "src": "book/match-celebration/models/board-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/models/index.ts?raw": {
+    "file": "assets/models-BpkYXmQK.js",
+    "name": "models",
+    "src": "book/match-celebration/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/board-layout.ts?raw": {
+    "file": "assets/board-layout-NV9u6Yya.js",
+    "name": "board-layout",
+    "src": "book/match-celebration/views/board-layout.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/board-view.ts?raw": {
+    "file": "assets/board-view-Dbfn10NP.js",
+    "name": "board-view",
+    "src": "book/match-celebration/views/board-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/celebration-view.ts?raw": {
+    "file": "assets/celebration-view-QaSCGyWY.js",
+    "name": "celebration-view",
+    "src": "book/match-celebration/views/celebration-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/flash-overlay-view.ts?raw": {
+    "file": "assets/flash-overlay-view-CtSBRTxi.js",
+    "name": "flash-overlay-view",
+    "src": "book/match-celebration/views/flash-overlay-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/game-view.tsx?raw": {
+    "file": "assets/game-view-Cwv84P7E.js",
+    "name": "game-view",
+    "src": "book/match-celebration/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/gems-view.ts?raw": {
+    "file": "assets/gems-view-DPRa0UxA.js",
+    "name": "gems-view",
+    "src": "book/match-celebration/views/gems-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/index.ts?raw": {
+    "file": "assets/views-BnBRzE4U.js",
+    "name": "views",
+    "src": "book/match-celebration/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-celebration/views/match-steps.ts?raw": {
+    "file": "assets/match-steps-UcNuWLuB.js",
+    "name": "match-steps",
+    "src": "book/match-celebration/views/match-steps.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/example.ts": {
+    "file": "assets/example-BoPf7jUL.js",
+    "name": "example",
+    "src": "book/match-effects-view-model/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/example.ts?raw": {
+    "file": "assets/example-DRbRPT7q.js",
+    "name": "example",
+    "src": "book/match-effects-view-model/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/main.ts?raw": {
+    "file": "assets/main-CepBbdfM.js",
+    "name": "main",
+    "src": "book/match-effects-view-model/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/models/board-model.ts?raw": {
+    "file": "assets/board-model-zBvKrCv2.js",
+    "name": "board-model",
+    "src": "book/match-effects-view-model/models/board-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/models/index.ts?raw": {
+    "file": "assets/models-Dw4OhgZk.js",
+    "name": "models",
+    "src": "book/match-effects-view-model/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/board-layout.ts?raw": {
+    "file": "assets/board-layout-Cp36aSz-.js",
+    "name": "board-layout",
+    "src": "book/match-effects-view-model/views/board-layout.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/board-view.ts?raw": {
+    "file": "assets/board-view-C575q6rK.js",
+    "name": "board-view",
+    "src": "book/match-effects-view-model/views/board-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/game-view.tsx?raw": {
+    "file": "assets/game-view-DPUd-hmV.js",
+    "name": "game-view",
+    "src": "book/match-effects-view-model/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/gems-view.ts?raw": {
+    "file": "assets/gems-view-L3H2CpoQ.js",
+    "name": "gems-view",
+    "src": "book/match-effects-view-model/views/gems-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/index.ts?raw": {
+    "file": "assets/views-j0c9COAb.js",
+    "name": "views",
+    "src": "book/match-effects-view-model/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/match-effects-view-model.ts?raw": {
+    "file": "assets/match-effects-view-model-xjSOUUTv.js",
+    "name": "match-effects-view-model",
+    "src": "book/match-effects-view-model/views/match-effects-view-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/match-effects-view-model/views/match-steps.ts?raw": {
+    "file": "assets/match-steps-qYIMI5dW.js",
+    "name": "match-steps",
+    "src": "book/match-effects-view-model/views/match-steps.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/example.ts": {
+    "file": "assets/example-CfB8p1ts.js",
+    "name": "example",
+    "src": "book/object-values-swarm/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/example.ts?raw": {
+    "file": "assets/example-DrGpCLal.js",
+    "name": "example",
+    "src": "book/object-values-swarm/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/main.ts?raw": {
+    "file": "assets/main-DTMBBE9F.js",
+    "name": "main",
+    "src": "book/object-values-swarm/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/meter/frame-meter.ts?raw": {
+    "file": "assets/frame-meter-D8zzxZKS.js",
+    "name": "frame-meter",
+    "src": "book/object-values-swarm/meter/frame-meter.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/meter/index.ts?raw": {
+    "file": "assets/meter-CAotWmjK.js",
+    "name": "meter",
+    "src": "book/object-values-swarm/meter/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/models/index.ts?raw": {
+    "file": "assets/models-4q1dVBNs.js",
+    "name": "models",
+    "src": "book/object-values-swarm/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/models/seeded-random.ts?raw": {
+    "file": "assets/seeded-random-GquJ0KjL.js",
+    "name": "seeded-random",
+    "src": "book/object-values-swarm/models/seeded-random.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/models/swarm-model.ts?raw": {
+    "file": "assets/swarm-model-W9ZbzIWb.js",
+    "name": "swarm-model",
+    "src": "book/object-values-swarm/models/swarm-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/views/index.ts?raw": {
+    "file": "assets/views-CriaBISb.js",
+    "name": "views",
+    "src": "book/object-values-swarm/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/views/meter-view.ts?raw": {
+    "file": "assets/meter-view-zLqz5TmV.js",
+    "name": "meter-view",
+    "src": "book/object-values-swarm/views/meter-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/object-values-swarm/views/swarm-view.ts?raw": {
+    "file": "assets/swarm-view-CHIuWCIf.js",
+    "name": "swarm-view",
+    "src": "book/object-values-swarm/views/swarm-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/example.ts": {
+    "file": "assets/example-DjQeLjPp.js",
+    "name": "example",
+    "src": "book/pause-and-slow-motion/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/example.ts?raw": {
+    "file": "assets/example-CKlDYyjc.js",
+    "name": "example",
+    "src": "book/pause-and-slow-motion/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/main.ts?raw": {
+    "file": "assets/main-ne6JWkr0.js",
+    "name": "main",
+    "src": "book/pause-and-slow-motion/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-Col258ju.js",
+    "name": "ball-model",
+    "src": "book/pause-and-slow-motion/models/ball-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/models/index.ts?raw": {
+    "file": "assets/models-Bab1A20m.js",
+    "name": "models",
+    "src": "book/pause-and-slow-motion/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/ball-view.ts?raw": {
+    "file": "assets/ball-view-FKOxohxF.js",
+    "name": "ball-view",
+    "src": "book/pause-and-slow-motion/views/ball-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/button-view.ts?raw": {
+    "file": "assets/button-view-lKII5DDF.js",
+    "name": "button-view",
+    "src": "book/pause-and-slow-motion/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/clock-view.ts?raw": {
+    "file": "assets/clock-view-CwRnsL4P.js",
+    "name": "clock-view",
+    "src": "book/pause-and-slow-motion/views/clock-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/game-view.ts?raw": {
+    "file": "assets/game-view-DKFpeTds.js",
+    "name": "game-view",
+    "src": "book/pause-and-slow-motion/views/game-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/index.ts?raw": {
+    "file": "assets/views-CwQ0nEsA.js",
+    "name": "views",
+    "src": "book/pause-and-slow-motion/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/pause-and-slow-motion/views/menu-view.ts?raw": {
+    "file": "assets/menu-view-Cslw2HtI.js",
+    "name": "menu-view",
+    "src": "book/pause-and-slow-motion/views/menu-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/example.ts": {
+    "file": "assets/example-C7cWWH_m.js",
+    "name": "example",
+    "src": "book/player-hud/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/example.ts?raw": {
+    "file": "assets/example-BgpZ_FlE.js",
+    "name": "example",
+    "src": "book/player-hud/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/main.ts?raw": {
+    "file": "assets/main-Bk5BeVD2.js",
+    "name": "main",
+    "src": "book/player-hud/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/models/index.ts?raw": {
+    "file": "assets/models-DHUefqlg.js",
+    "name": "models",
+    "src": "book/player-hud/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/models/player-model.ts?raw": {
+    "file": "assets/player-model-iEp1iqVE.js",
+    "name": "player-model",
+    "src": "book/player-hud/models/player-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/button-view.tsx?raw": {
+    "file": "assets/button-view-CKYBMwwH.js",
+    "name": "button-view",
+    "src": "book/player-hud/views/button-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/easings.ts?raw": {
+    "file": "assets/easings-BVyMujcj.js",
+    "name": "easings",
+    "src": "book/player-hud/views/easings.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/game-view.tsx?raw": {
+    "file": "assets/game-view-DNZmOgDG.js",
+    "name": "game-view",
+    "src": "book/player-hud/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/hurt-flash-view.ts?raw": {
+    "file": "assets/hurt-flash-view-6xBKspSn.js",
+    "name": "hurt-flash-view",
+    "src": "book/player-hud/views/hurt-flash-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/index.ts?raw": {
+    "file": "assets/views-Bu7ndO4e.js",
+    "name": "views",
+    "src": "book/player-hud/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/player-hud-view.ts?raw": {
+    "file": "assets/player-hud-view-BiZ5mK_s.js",
+    "name": "player-hud-view",
+    "src": "book/player-hud/views/player-hud-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/smooth-score-view.ts?raw": {
+    "file": "assets/smooth-score-view-Jc4w8tQq.js",
+    "name": "smooth-score-view",
+    "src": "book/player-hud/views/smooth-score-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/player-hud/views/status-icon-view.ts?raw": {
+    "file": "assets/status-icon-view-Cc4CWXLz.js",
+    "name": "status-icon-view",
+    "src": "book/player-hud/views/status-icon-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/example.ts": {
+    "file": "assets/example-_boYdPQF.js",
+    "name": "example",
+    "src": "book/poll-vs-event-coins/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/example.ts?raw": {
+    "file": "assets/example-C-iI0vo8.js",
+    "name": "example",
+    "src": "book/poll-vs-event-coins/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/main.ts?raw": {
+    "file": "assets/main-CGN1iVu6.js",
+    "name": "main",
+    "src": "book/poll-vs-event-coins/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/models/index.ts?raw": {
+    "file": "assets/models-9xbgvoWz.js",
+    "name": "models",
+    "src": "book/poll-vs-event-coins/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/models/player-model.ts?raw": {
+    "file": "assets/player-model-hWKCz0WC.js",
+    "name": "player-model",
+    "src": "book/poll-vs-event-coins/models/player-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/draw-coin.ts?raw": {
+    "file": "assets/draw-coin-BXsmiF3v.js",
+    "name": "draw-coin",
+    "src": "book/poll-vs-event-coins/views/draw-coin.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/event-hud-view.ts?raw": {
+    "file": "assets/event-hud-view-BHSsZ2V-.js",
+    "name": "event-hud-view",
+    "src": "book/poll-vs-event-coins/views/event-hud-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/game-view.tsx?raw": {
+    "file": "assets/game-view-CL9X07Mg.js",
+    "name": "game-view",
+    "src": "book/poll-vs-event-coins/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/index.ts?raw": {
+    "file": "assets/views-BUUdZtJq.js",
+    "name": "views",
+    "src": "book/poll-vs-event-coins/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/polling-hud-view.tsx?raw": {
+    "file": "assets/polling-hud-view-B5fQio44.js",
+    "name": "polling-hud-view",
+    "src": "book/poll-vs-event-coins/views/polling-hud-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/poll-vs-event-coins/views/view-constants.ts?raw": {
+    "file": "assets/view-constants-DaslPv2x.js",
+    "name": "view-constants",
+    "src": "book/poll-vs-event-coins/views/view-constants.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/example.ts": {
+    "file": "assets/example-C-U__vRF.js",
+    "name": "example",
+    "src": "book/rock-heartbeat/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/example.ts?raw": {
+    "file": "assets/example-BQgayj3b.js",
+    "name": "example",
+    "src": "book/rock-heartbeat/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/main.ts?raw": {
+    "file": "assets/main-BUR0Yn_y.js",
+    "name": "main",
+    "src": "book/rock-heartbeat/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/models/index.ts?raw": {
+    "file": "assets/models-DJ2sIi_L.js",
+    "name": "models",
+    "src": "book/rock-heartbeat/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/models/rock-field-model.ts?raw": {
+    "file": "assets/rock-field-model-5Gygm7oZ.js",
+    "name": "rock-field-model",
+    "src": "book/rock-heartbeat/models/rock-field-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/views/field-view.tsx?raw": {
+    "file": "assets/field-view-DNlMU_PX.js",
+    "name": "field-view",
+    "src": "book/rock-heartbeat/views/field-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/views/heartbeat-view.ts?raw": {
+    "file": "assets/heartbeat-view-15o8nedp.js",
+    "name": "heartbeat-view",
+    "src": "book/rock-heartbeat/views/heartbeat-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/views/index.ts?raw": {
+    "file": "assets/views-D6CcHQYO.js",
+    "name": "views",
+    "src": "book/rock-heartbeat/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/views/rock-audio-view.ts?raw": {
+    "file": "assets/rock-audio-view-BJaIoAYC.js",
+    "name": "rock-audio-view",
+    "src": "book/rock-heartbeat/views/rock-audio-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/rock-heartbeat/views/sounds.ts?raw": {
+    "file": "assets/sounds-CQjsmoJ2.js",
+    "name": "sounds",
+    "src": "book/rock-heartbeat/views/sounds.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/example.ts": {
+    "file": "assets/example-CcBIE0ng.js",
+    "name": "example",
+    "src": "book/score-roll-up/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/example.ts?raw": {
+    "file": "assets/example-BoBYGLgJ.js",
+    "name": "example",
+    "src": "book/score-roll-up/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/main.ts?raw": {
+    "file": "assets/main-2hzD4Rnt.js",
+    "name": "main",
+    "src": "book/score-roll-up/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/models/gem-model.ts?raw": {
+    "file": "assets/gem-model-ekdyunyx.js",
+    "name": "gem-model",
+    "src": "book/score-roll-up/models/gem-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/models/index.ts?raw": {
+    "file": "assets/models-BQ1CVQdM.js",
+    "name": "models",
+    "src": "book/score-roll-up/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/views/hunt-view.ts?raw": {
+    "file": "assets/hunt-view-CZF-Rzro.js",
+    "name": "hunt-view",
+    "src": "book/score-roll-up/views/hunt-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/views/index.ts?raw": {
+    "file": "assets/views-C8CFRV6b.js",
+    "name": "views",
+    "src": "book/score-roll-up/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/score-roll-up/views/score-view.ts?raw": {
+    "file": "assets/score-view-BMeEJakb.js",
+    "name": "score-view",
+    "src": "book/score-roll-up/views/score-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/example.ts": {
+    "file": "assets/example-DlMQYBXj.js",
+    "name": "example",
+    "src": "book/seeded-boards/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/example.ts?raw": {
+    "file": "assets/example-BIhjiCoH.js",
+    "name": "example",
+    "src": "book/seeded-boards/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/main.ts?raw": {
+    "file": "assets/main-BXKCmXHO.js",
+    "name": "main",
+    "src": "book/seeded-boards/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/models/board-model.ts?raw": {
+    "file": "assets/board-model-BeaylN_N.js",
+    "name": "board-model",
+    "src": "book/seeded-boards/models/board-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/models/index.ts?raw": {
+    "file": "assets/models-BfDBkGTB.js",
+    "name": "models",
+    "src": "book/seeded-boards/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/models/seeded-random.ts?raw": {
+    "file": "assets/seeded-random-Coe84J1N.js",
+    "name": "seeded-random",
+    "src": "book/seeded-boards/models/seeded-random.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/views/board-view.ts?raw": {
+    "file": "assets/board-view-BUvh_J9w.js",
+    "name": "board-view",
+    "src": "book/seeded-boards/views/board-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/seeded-boards/views/index.ts?raw": {
+    "file": "assets/views-Wj9bhUfO.js",
+    "name": "views",
+    "src": "book/seeded-boards/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/example.ts": {
+    "file": "assets/example-BfLKIEJz.js",
+    "name": "example",
+    "src": "book/shield-on-the-clock/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/example.ts?raw": {
+    "file": "assets/example-C1MSm9tX.js",
+    "name": "example",
+    "src": "book/shield-on-the-clock/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/main.ts?raw": {
+    "file": "assets/main-D5ed8J40.js",
+    "name": "main",
+    "src": "book/shield-on-the-clock/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/models/index.ts?raw": {
+    "file": "assets/models-DVWjlPpA.js",
+    "name": "models",
+    "src": "book/shield-on-the-clock/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/models/shield-model.ts?raw": {
+    "file": "assets/shield-model-DMyYl_pd.js",
+    "name": "shield-model",
+    "src": "book/shield-on-the-clock/models/shield-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/models/timeout-shield-model.ts?raw": {
+    "file": "assets/timeout-shield-model-Bd2v_cgk.js",
+    "name": "timeout-shield-model",
+    "src": "book/shield-on-the-clock/models/timeout-shield-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/views/button-view.ts?raw": {
+    "file": "assets/button-view-2ef5W-UC.js",
+    "name": "button-view",
+    "src": "book/shield-on-the-clock/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/views/index.ts?raw": {
+    "file": "assets/views-BeTzRrJR.js",
+    "name": "views",
+    "src": "book/shield-on-the-clock/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shield-on-the-clock/views/shield-view.ts?raw": {
+    "file": "assets/shield-view-Cff_tx5L.js",
+    "name": "shield-view",
+    "src": "book/shield-on-the-clock/views/shield-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/example.ts": {
+    "file": "assets/example-CCKUqfyt.js",
+    "name": "example",
+    "src": "book/ship-audio-view/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/example.ts?raw": {
+    "file": "assets/example-Buohnl-o.js",
+    "name": "example",
+    "src": "book/ship-audio-view/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/main.ts?raw": {
+    "file": "assets/main-Bb5C9laq.js",
+    "name": "main",
+    "src": "book/ship-audio-view/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/models/game-model.ts?raw": {
+    "file": "assets/game-model-BNlCHZTE.js",
+    "name": "game-model",
+    "src": "book/ship-audio-view/models/game-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/models/index.ts?raw": {
+    "file": "assets/models-C2uVd9Te.js",
+    "name": "models",
+    "src": "book/ship-audio-view/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/views/game-view.tsx?raw": {
+    "file": "assets/game-view-D0wo_OGX.js",
+    "name": "game-view",
+    "src": "book/ship-audio-view/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/views/index.ts?raw": {
+    "file": "assets/views-CEKlHQe5.js",
+    "name": "views",
+    "src": "book/ship-audio-view/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/views/ship-audio-view.ts?raw": {
+    "file": "assets/ship-audio-view-BqQ9W0dT.js",
+    "name": "ship-audio-view",
+    "src": "book/ship-audio-view/views/ship-audio-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/ship-audio-view/views/sounds.ts?raw": {
+    "file": "assets/sounds-TBuTP06q.js",
+    "name": "sounds",
+    "src": "book/ship-audio-view/views/sounds.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/example.ts": {
+    "file": "assets/example-Dre-LiUP.js",
+    "name": "example",
+    "src": "book/shots-fired-count/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/example.ts?raw": {
+    "file": "assets/example-BoVHlHrT.js",
+    "name": "example",
+    "src": "book/shots-fired-count/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/main.ts?raw": {
+    "file": "assets/main-Dp1wBYdX.js",
+    "name": "main",
+    "src": "book/shots-fired-count/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/models/index.ts?raw": {
+    "file": "assets/models-BWEpLi5y.js",
+    "name": "models",
+    "src": "book/shots-fired-count/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/models/ship-model.ts?raw": {
+    "file": "assets/ship-model-89x4n7B5.js",
+    "name": "ship-model",
+    "src": "book/shots-fired-count/models/ship-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/views/game-view.ts?raw": {
+    "file": "assets/game-view-CtUBxble.js",
+    "name": "game-view",
+    "src": "book/shots-fired-count/views/game-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/views/index.ts?raw": {
+    "file": "assets/views-DY5BDSWh.js",
+    "name": "views",
+    "src": "book/shots-fired-count/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/views/ship-view.ts?raw": {
+    "file": "assets/ship-view-CtnFNLkp.js",
+    "name": "ship-view",
+    "src": "book/shots-fired-count/views/ship-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/shots-fired-count/views/shot-reactions-view.ts?raw": {
+    "file": "assets/shot-reactions-view-EsDE_nVG.js",
+    "name": "shot-reactions-view",
+    "src": "book/shots-fired-count/views/shot-reactions-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/example.ts": {
+    "file": "assets/example-7mMbSUwX.js",
+    "name": "example",
+    "src": "book/sprite-pool/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/example.ts?raw": {
+    "file": "assets/example-BKgDqpxJ.js",
+    "name": "example",
+    "src": "book/sprite-pool/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/main.ts?raw": {
+    "file": "assets/main-CHAqcX_c.js",
+    "name": "main",
+    "src": "book/sprite-pool/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/meter/frame-meter.ts?raw": {
+    "file": "assets/frame-meter-DycCj4sc.js",
+    "name": "frame-meter",
+    "src": "book/sprite-pool/meter/frame-meter.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/meter/index.ts?raw": {
+    "file": "assets/meter-CkDjoX82.js",
+    "name": "meter",
+    "src": "book/sprite-pool/meter/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/models/fountain-model.ts?raw": {
+    "file": "assets/fountain-model-CEwk0L4z.js",
+    "name": "fountain-model",
+    "src": "book/sprite-pool/models/fountain-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/models/index.ts?raw": {
+    "file": "assets/models-BYgzgMi0.js",
+    "name": "models",
+    "src": "book/sprite-pool/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/models/seeded-random.ts?raw": {
+    "file": "assets/seeded-random-wH_SUbNp.js",
+    "name": "seeded-random",
+    "src": "book/sprite-pool/models/seeded-random.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/views/index.ts?raw": {
+    "file": "assets/views-weBTaltu.js",
+    "name": "views",
+    "src": "book/sprite-pool/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/views/meter-view.ts?raw": {
+    "file": "assets/meter-view-DGE6O84z.js",
+    "name": "meter-view",
+    "src": "book/sprite-pool/views/meter-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/sprite-pool/views/sparks-view.ts?raw": {
+    "file": "assets/sparks-view-E1khxKuH.js",
+    "name": "sparks-view",
+    "src": "book/sprite-pool/views/sparks-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/example.ts": {
+    "file": "assets/example-JCe7EQl2.js",
+    "name": "example",
+    "src": "book/stage-music/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/example.ts?raw": {
+    "file": "assets/example-DXdi8ROP.js",
+    "name": "example",
+    "src": "book/stage-music/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/main.ts?raw": {
+    "file": "assets/main-DSgzM9sv.js",
+    "name": "main",
+    "src": "book/stage-music/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/models/index.ts?raw": {
+    "file": "assets/models-By3MxvrH.js",
+    "name": "models",
+    "src": "book/stage-music/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/models/stage-model.ts?raw": {
+    "file": "assets/stage-model-UKjLzBNm.js",
+    "name": "stage-model",
+    "src": "book/stage-music/models/stage-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/views/beat-pulse-view.ts?raw": {
+    "file": "assets/beat-pulse-view-BJEaRs4d.js",
+    "name": "beat-pulse-view",
+    "src": "book/stage-music/views/beat-pulse-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/views/index.ts?raw": {
+    "file": "assets/views-DqbWUTJZ.js",
+    "name": "views",
+    "src": "book/stage-music/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/views/music-view.ts?raw": {
+    "file": "assets/music-view-BJ1D2A1d.js",
+    "name": "music-view",
+    "src": "book/stage-music/views/music-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/views/songs.ts?raw": {
+    "file": "assets/songs-B3b31GdK.js",
+    "name": "songs",
+    "src": "book/stage-music/views/songs.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stage-music/views/stage-view.tsx?raw": {
+    "file": "assets/stage-view-Cy1G6vhV.js",
+    "name": "stage-view",
+    "src": "book/stage-music/views/stage-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/example.ts": {
+    "file": "assets/example-Dp5krxln.js",
+    "name": "example",
+    "src": "book/stopwatch-buttons/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/example.ts?raw": {
+    "file": "assets/example-BpyOuXfC.js",
+    "name": "example",
+    "src": "book/stopwatch-buttons/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/main.ts?raw": {
+    "file": "assets/main-BbOI3q3t.js",
+    "name": "main",
+    "src": "book/stopwatch-buttons/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/models/index.ts?raw": {
+    "file": "assets/models-D76DS354.js",
+    "name": "models",
+    "src": "book/stopwatch-buttons/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/models/stopwatch-model.ts?raw": {
+    "file": "assets/stopwatch-model-CU9fBuAo.js",
+    "name": "stopwatch-model",
+    "src": "book/stopwatch-buttons/models/stopwatch-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/views/button-view.ts?raw": {
+    "file": "assets/button-view-CvtJqpgK.js",
+    "name": "button-view",
+    "src": "book/stopwatch-buttons/views/button-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/views/index.ts?raw": {
+    "file": "assets/views-Czc_zWKH.js",
+    "name": "views",
+    "src": "book/stopwatch-buttons/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/stopwatch-buttons/views/stopwatch-view.ts?raw": {
+    "file": "assets/stopwatch-view-Dke4AbHf.js",
+    "name": "stopwatch-view",
+    "src": "book/stopwatch-buttons/views/stopwatch-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/example.ts": {
+    "file": "assets/example-D8zH9FDa.js",
+    "name": "example",
+    "src": "book/switch-game-phases/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/example.ts?raw": {
+    "file": "assets/example-Dx9JPD5P.js",
+    "name": "example",
+    "src": "book/switch-game-phases/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/main.ts?raw": {
+    "file": "assets/main-BT4Mu2rs.js",
+    "name": "main",
+    "src": "book/switch-game-phases/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/models/game-model.ts?raw": {
+    "file": "assets/game-model-LVyHIDpU.js",
+    "name": "game-model",
+    "src": "book/switch-game-phases/models/game-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/models/index.ts?raw": {
+    "file": "assets/models-DIxFGlkR.js",
+    "name": "models",
+    "src": "book/switch-game-phases/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/game-over-view.tsx?raw": {
+    "file": "assets/game-over-view-DDDb0ZhY.js",
+    "name": "game-over-view",
+    "src": "book/switch-game-phases/views/game-over-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/game-view.tsx?raw": {
+    "file": "assets/game-view-CqEf7gw6.js",
+    "name": "game-view",
+    "src": "book/switch-game-phases/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/index.ts?raw": {
+    "file": "assets/views-D-5bE9mE.js",
+    "name": "views",
+    "src": "book/switch-game-phases/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/play-area-view.tsx?raw": {
+    "file": "assets/play-area-view-DODTYltt.js",
+    "name": "play-area-view",
+    "src": "book/switch-game-phases/views/play-area-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/title-view.tsx?raw": {
+    "file": "assets/title-view-CKLmLh0E.js",
+    "name": "title-view",
+    "src": "book/switch-game-phases/views/title-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/switch-game-phases/views/view-constants.ts?raw": {
+    "file": "assets/view-constants-4OG401VT.js",
+    "name": "view-constants",
+    "src": "book/switch-game-phases/views/view-constants.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/example.ts": {
+    "file": "assets/example-BQBhXFIQ.js",
+    "name": "example",
+    "src": "book/thrusting-ship/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/example.ts?raw": {
+    "file": "assets/example-DCAEOT8U.js",
+    "name": "example",
+    "src": "book/thrusting-ship/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/main.ts?raw": {
+    "file": "assets/main-Mb0cQuQ4.js",
+    "name": "main",
+    "src": "book/thrusting-ship/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/models/index.ts?raw": {
+    "file": "assets/models-eJ2kcuDO.js",
+    "name": "models",
+    "src": "book/thrusting-ship/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/models/ship-model.ts?raw": {
+    "file": "assets/ship-model-BPiypTFr.js",
+    "name": "ship-model",
+    "src": "book/thrusting-ship/models/ship-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/views/index.ts?raw": {
+    "file": "assets/views-D_hcUHln.js",
+    "name": "views",
+    "src": "book/thrusting-ship/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/thrusting-ship/views/ship-view.ts?raw": {
+    "file": "assets/ship-view-DSDb0_1y.js",
+    "name": "ship-view",
+    "src": "book/thrusting-ship/views/ship-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/example.ts": {
+    "file": "assets/example-BBCI5XRe.js",
+    "name": "example",
+    "src": "book/untangled-ball/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/example.ts?raw": {
+    "file": "assets/example-TdwVwYWM.js",
+    "name": "example",
+    "src": "book/untangled-ball/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/main.ts?raw": {
+    "file": "assets/main-Dpsv-YOM.js",
+    "name": "main",
+    "src": "book/untangled-ball/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-Cx_yXX5_.js",
+    "name": "ball-model",
+    "src": "book/untangled-ball/models/ball-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/models/index.ts?raw": {
+    "file": "assets/models-Czbd2QrH.js",
+    "name": "models",
+    "src": "book/untangled-ball/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/views/ball-view.ts?raw": {
+    "file": "assets/ball-view-DSk6c7LY.js",
+    "name": "ball-view",
+    "src": "book/untangled-ball/views/ball-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/views/height-view.ts?raw": {
+    "file": "assets/height-view-DwUq9Ca_.js",
+    "name": "height-view",
+    "src": "book/untangled-ball/views/height-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/untangled-ball/views/index.ts?raw": {
+    "file": "assets/views-CU21nvtu.js",
+    "name": "views",
+    "src": "book/untangled-ball/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/example.ts": {
+    "file": "assets/example-DpIV5sJX.js",
+    "name": "example",
+    "src": "book/win-banner-poses/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/example.ts?raw": {
+    "file": "assets/example-o27I_rV5.js",
+    "name": "example",
+    "src": "book/win-banner-poses/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/main.ts?raw": {
+    "file": "assets/main-DiYQg_BI.js",
+    "name": "main",
+    "src": "book/win-banner-poses/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/models/index.ts?raw": {
+    "file": "assets/models-MDi7G72o.js",
+    "name": "models",
+    "src": "book/win-banner-poses/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/models/win-round-model.ts?raw": {
+    "file": "assets/win-round-model-Bgr4Aig5.js",
+    "name": "win-round-model",
+    "src": "book/win-banner-poses/models/win-round-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/views/index.ts?raw": {
+    "file": "assets/views-DAT8EEf5.js",
+    "name": "views",
+    "src": "book/win-banner-poses/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/views/pose-frame-view.ts?raw": {
+    "file": "assets/pose-frame-view-Urp15qeW.js",
+    "name": "pose-frame-view",
+    "src": "book/win-banner-poses/views/pose-frame-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/win-banner-poses/views/win-banner-view.ts?raw": {
+    "file": "assets/win-banner-view-SV4BylqS.js",
+    "name": "win-banner-view",
+    "src": "book/win-banner-poses/views/win-banner-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/example.ts": {
+    "file": "assets/example-Bdf63WHs.js",
+    "name": "example",
+    "src": "book/wipe-motion-setting/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/example.ts?raw": {
+    "file": "assets/example-Ba023fRP.js",
+    "name": "example",
+    "src": "book/wipe-motion-setting/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/main.ts?raw": {
+    "file": "assets/main-BySJZIx6.js",
+    "name": "main",
+    "src": "book/wipe-motion-setting/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/models/index.ts?raw": {
+    "file": "assets/models-CCmmrXdv.js",
+    "name": "models",
+    "src": "book/wipe-motion-setting/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/models/level-model.ts?raw": {
+    "file": "assets/level-model-8oBPVFlE.js",
+    "name": "level-model",
+    "src": "book/wipe-motion-setting/models/level-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/views/game-view.tsx?raw": {
+    "file": "assets/game-view-C9nP5C_I.js",
+    "name": "game-view",
+    "src": "book/wipe-motion-setting/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/views/index.ts?raw": {
+    "file": "assets/views-DkIt2Hg-.js",
+    "name": "views",
+    "src": "book/wipe-motion-setting/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/views/level-pane-view.ts?raw": {
+    "file": "assets/level-pane-view-B-5JPOiz.js",
+    "name": "level-pane-view",
+    "src": "book/wipe-motion-setting/views/level-pane-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/views/switch-view.tsx?raw": {
+    "file": "assets/switch-view-tUpJfAvB.js",
+    "name": "switch-view",
+    "src": "book/wipe-motion-setting/views/switch-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-motion-setting/views/wipe-view-model.ts?raw": {
+    "file": "assets/wipe-view-model-DTqHO41h.js",
+    "name": "wipe-view-model",
+    "src": "book/wipe-motion-setting/views/wipe-view-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/example.ts": {
+    "file": "assets/example-CvrkllTu.js",
+    "name": "example",
+    "src": "book/wipe-reduced-motion/example.ts",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/example.ts?raw": {
+    "file": "assets/example-PxPLao6w.js",
+    "name": "example",
+    "src": "book/wipe-reduced-motion/example.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/main.ts?raw": {
+    "file": "assets/main-B_53HqbX.js",
+    "name": "main",
+    "src": "book/wipe-reduced-motion/main.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/models/index.ts?raw": {
+    "file": "assets/models-DnuxlSeS.js",
+    "name": "models",
+    "src": "book/wipe-reduced-motion/models/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/models/level-model.ts?raw": {
+    "file": "assets/level-model-C6D_3m87.js",
+    "name": "level-model",
+    "src": "book/wipe-reduced-motion/models/level-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/views/game-view.tsx?raw": {
+    "file": "assets/game-view-YoplOyQW.js",
+    "name": "game-view",
+    "src": "book/wipe-reduced-motion/views/game-view.tsx?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/views/index.ts?raw": {
+    "file": "assets/views-JBwiYkmz.js",
+    "name": "views",
+    "src": "book/wipe-reduced-motion/views/index.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/views/level-pane-view.ts?raw": {
+    "file": "assets/level-pane-view-BOBcSP4S.js",
+    "name": "level-pane-view",
+    "src": "book/wipe-reduced-motion/views/level-pane-view.ts?raw",
+    "isDynamicEntry": true
+  },
+  "book/wipe-reduced-motion/views/wipe-view-model.ts?raw": {
+    "file": "assets/wipe-view-model-DXnwwuSG.js",
+    "name": "wipe-view-model",
+    "src": "book/wipe-reduced-motion/views/wipe-view-model.ts?raw",
+    "isDynamicEntry": true
+  },
+  "embed.html": {
+    "file": "assets/embed-DXbey6TI.js",
+    "name": "embed",
+    "src": "embed.html",
+    "isEntry": true,
+    "imports": [
+      "_playground-ByX2NOb4.js",
+      "_view-tick-api-DAlrDFkv.js",
+      "_reaction-Bfs79Xnn.js",
+      "_jsx-runtime-Cv3g_kzU.js",
+      "_src-B1VN_dYR.js",
+      "_preload-helper-tZzZua0T.js",
+      "_palettes-DHRVsLSX.js"
+    ],
+    "dynamicImports": [
+      "src/editor/index.ts"
+    ],
+    "css": [
+      "assets/embed-CP0EoJx7.css"
+    ]
+  },
+  "examples/bouncing-ball-jsx/example.ts": {
+    "file": "assets/example-DdTQCxTd.js",
+    "name": "example",
+    "src": "examples/bouncing-ball-jsx/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-BWZpYy9-.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/example.ts?raw": {
+    "file": "assets/example-6yBf7He0.js",
+    "name": "example",
+    "src": "examples/bouncing-ball-jsx/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-DyXeY_vl.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/main.ts?raw": {
+    "file": "assets/main-Bu3xoht3.js",
+    "name": "main",
+    "src": "examples/bouncing-ball-jsx/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-DFz56Vjb.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-s3ZRVUc9.js",
+    "name": "ball-model",
+    "src": "examples/bouncing-ball-jsx/models/ball-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ball-model-DhJWScfJ.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/models/index.ts?raw": {
+    "file": "assets/models-HyBClLjh.js",
+    "name": "models",
+    "src": "examples/bouncing-ball-jsx/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-BjjJNjJk.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/views/ball-view.tsx?raw": {
+    "file": "assets/ball-view-B0oOGVxq.js",
+    "name": "ball-view",
+    "src": "examples/bouncing-ball-jsx/views/ball-view.tsx?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ball-view-Bu8Fc6SB.js"
+    ]
+  },
+  "examples/bouncing-ball-jsx/views/index.ts?raw": {
+    "file": "assets/views-CvXfCOOQ.js",
+    "name": "views",
+    "src": "examples/bouncing-ball-jsx/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-DWk9FAfq.js"
+    ]
+  },
+  "examples/bouncing-ball/example.ts": {
+    "file": "assets/example-COSqo8Up.js",
+    "name": "example",
+    "src": "examples/bouncing-ball/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-DbUN7Gzd.js"
+    ]
+  },
+  "examples/bouncing-ball/example.ts?raw": {
+    "file": "assets/example-U5y-2K9N.js",
+    "name": "example",
+    "src": "examples/bouncing-ball/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-D86fZ1_J.js"
+    ]
+  },
+  "examples/bouncing-ball/main.ts?raw": {
+    "file": "assets/main-BToq6BJj.js",
+    "name": "main",
+    "src": "examples/bouncing-ball/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-wJJI_TJX.js"
+    ]
+  },
+  "examples/bouncing-ball/models/ball-model.ts?raw": {
+    "file": "assets/ball-model-CbJqb1or.js",
+    "name": "ball-model",
+    "src": "examples/bouncing-ball/models/ball-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ball-model-B2MYbwn5.js"
+    ]
+  },
+  "examples/bouncing-ball/models/index.ts?raw": {
+    "file": "assets/models-DmM92P1_.js",
+    "name": "models",
+    "src": "examples/bouncing-ball/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-CAY9lgDL.js"
+    ]
+  },
+  "examples/bouncing-ball/views/ball-view.ts?raw": {
+    "file": "assets/ball-view-Ce8HaCPn.js",
+    "name": "ball-view",
+    "src": "examples/bouncing-ball/views/ball-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ball-view-BZ3Tri22.js"
+    ]
+  },
+  "examples/bouncing-ball/views/index.ts?raw": {
+    "file": "assets/views-BAHbxnLh.js",
+    "name": "views",
+    "src": "examples/bouncing-ball/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-D6by-OVM.js"
+    ]
+  },
+  "examples/clock/example.ts": {
+    "file": "assets/example-B-3MlpZV.js",
+    "name": "example",
+    "src": "examples/clock/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-DHYptu3Q.js"
+    ]
+  },
+  "examples/clock/example.ts?raw": {
+    "file": "assets/example-CBlCU_BW.js",
+    "name": "example",
+    "src": "examples/clock/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-Bo4Rke50.js"
+    ]
+  },
+  "examples/clock/main.ts?raw": {
+    "file": "assets/main-Zo9uCHyb.js",
+    "name": "main",
+    "src": "examples/clock/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-BEtNrIeq.js"
+    ]
+  },
+  "examples/clock/models/clock-model.ts?raw": {
+    "file": "assets/clock-model-DJh75qax.js",
+    "name": "clock-model",
+    "src": "examples/clock/models/clock-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_clock-model-CdPmRc4K.js"
+    ]
+  },
+  "examples/clock/models/index.ts?raw": {
+    "file": "assets/models-BelqovZJ.js",
+    "name": "models",
+    "src": "examples/clock/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-BH_ZRvfD.js"
+    ]
+  },
+  "examples/clock/views/clock-view.ts?raw": {
+    "file": "assets/clock-view-C_9GEIfU.js",
+    "name": "clock-view",
+    "src": "examples/clock/views/clock-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_clock-view-vOAcx3XJ.js"
+    ]
+  },
+  "examples/clock/views/index.ts?raw": {
+    "file": "assets/views-DQmtc3yA.js",
+    "name": "views",
+    "src": "examples/clock/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-CT94UDJI.js"
+    ]
+  },
+  "examples/countdown-timer/example.ts": {
+    "file": "assets/example-8HzlPRhK.js",
+    "name": "example",
+    "src": "examples/countdown-timer/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-BvOijASx.js"
+    ]
+  },
+  "examples/countdown-timer/example.ts?raw": {
+    "file": "assets/example-Bp8lg_MT.js",
+    "name": "example",
+    "src": "examples/countdown-timer/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-BDZR5_ET.js"
+    ]
+  },
+  "examples/countdown-timer/main.ts?raw": {
+    "file": "assets/main--ler86Mx.js",
+    "name": "main",
+    "src": "examples/countdown-timer/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-DU5a3OIa.js"
+    ]
+  },
+  "examples/countdown-timer/models/index.ts?raw": {
+    "file": "assets/models-BTKd1KHr.js",
+    "name": "models",
+    "src": "examples/countdown-timer/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-CgvzB1kR.js"
+    ]
+  },
+  "examples/countdown-timer/models/timer-model.ts?raw": {
+    "file": "assets/timer-model-BYum-8Wj.js",
+    "name": "timer-model",
+    "src": "examples/countdown-timer/models/timer-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_timer-model-Dy7aO0b1.js"
+    ]
+  },
+  "examples/countdown-timer/views/index.ts?raw": {
+    "file": "assets/views-BDJqbW-9.js",
+    "name": "views",
+    "src": "examples/countdown-timer/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-fBqDrrCa.js"
+    ]
+  },
+  "examples/countdown-timer/views/timer-view.ts?raw": {
+    "file": "assets/timer-view-B3BQ5rEP.js",
+    "name": "timer-view",
+    "src": "examples/countdown-timer/views/timer-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_timer-view-Cch2p-9M.js"
+    ]
+  },
+  "examples/keyboard-sprite/example.ts": {
+    "file": "assets/example-Bi3fL317.js",
+    "name": "example",
+    "src": "examples/keyboard-sprite/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-wPP87SqC.js"
+    ]
+  },
+  "examples/keyboard-sprite/example.ts?raw": {
+    "file": "assets/example-Dz168JEe.js",
+    "name": "example",
+    "src": "examples/keyboard-sprite/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-MZ_Pt1wI.js"
+    ]
+  },
+  "examples/keyboard-sprite/main.ts?raw": {
+    "file": "assets/main-E97pUMTc.js",
+    "name": "main",
+    "src": "examples/keyboard-sprite/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-Bnfe6IXY.js"
+    ]
+  },
+  "examples/keyboard-sprite/models/index.ts?raw": {
+    "file": "assets/models-DQFGioI0.js",
+    "name": "models",
+    "src": "examples/keyboard-sprite/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-BU0fDqhR.js"
+    ]
+  },
+  "examples/keyboard-sprite/models/sprite-model.ts?raw": {
+    "file": "assets/sprite-model-CIj0dPNr.js",
+    "name": "sprite-model",
+    "src": "examples/keyboard-sprite/models/sprite-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_sprite-model-CukxSN8k.js"
+    ]
+  },
+  "examples/keyboard-sprite/views/index.ts?raw": {
+    "file": "assets/views-CjvAAOS1.js",
+    "name": "views",
+    "src": "examples/keyboard-sprite/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-BybSqlov.js"
+    ]
+  },
+  "examples/keyboard-sprite/views/sprite-view.ts?raw": {
+    "file": "assets/sprite-view-BGK34UMi.js",
+    "name": "sprite-view",
+    "src": "examples/keyboard-sprite/views/sprite-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_sprite-view-D-i78zGH.js"
+    ]
+  },
+  "examples/score-counter/example.ts": {
+    "file": "assets/example-CBazcwB1.js",
+    "name": "example",
+    "src": "examples/score-counter/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-D697EPJJ.js"
+    ]
+  },
+  "examples/score-counter/example.ts?raw": {
+    "file": "assets/example-DMCp6-cf.js",
+    "name": "example",
+    "src": "examples/score-counter/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-D-kkNoEN.js"
+    ]
+  },
+  "examples/score-counter/main.ts?raw": {
+    "file": "assets/main-CVPKIgLv.js",
+    "name": "main",
+    "src": "examples/score-counter/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-8iMpfNKj.js"
+    ]
+  },
+  "examples/score-counter/models/frenzy-model.ts?raw": {
+    "file": "assets/frenzy-model-eUZ4G6mr.js",
+    "name": "frenzy-model",
+    "src": "examples/score-counter/models/frenzy-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_frenzy-model-U9EnDI7q.js"
+    ]
+  },
+  "examples/score-counter/models/index.ts?raw": {
+    "file": "assets/models-BWpr9gY7.js",
+    "name": "models",
+    "src": "examples/score-counter/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-wvwScVeQ.js"
+    ]
+  },
+  "examples/score-counter/views/frenzy-view.ts?raw": {
+    "file": "assets/frenzy-view-DG8JB0Lo.js",
+    "name": "frenzy-view",
+    "src": "examples/score-counter/views/frenzy-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_frenzy-view-6_A7Sq8-.js"
+    ]
+  },
+  "examples/score-counter/views/index.ts?raw": {
+    "file": "assets/views-CscHVhtU.js",
+    "name": "views",
+    "src": "examples/score-counter/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-BmBmM3GH.js"
+    ]
+  },
+  "examples/traffic-light-jsx/example.ts": {
+    "file": "assets/example-CICIeBEV.js",
+    "name": "example",
+    "src": "examples/traffic-light-jsx/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-BzO0htRA.js"
+    ]
+  },
+  "examples/traffic-light-jsx/example.ts?raw": {
+    "file": "assets/example-DEvdSbfy.js",
+    "name": "example",
+    "src": "examples/traffic-light-jsx/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-DBxFIE0y.js"
+    ]
+  },
+  "examples/traffic-light-jsx/main.ts?raw": {
+    "file": "assets/main-DFsSN0NZ.js",
+    "name": "main",
+    "src": "examples/traffic-light-jsx/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-BqYgVnoE.js"
+    ]
+  },
+  "examples/traffic-light-jsx/models/index.ts?raw": {
+    "file": "assets/models-D4K-e-FF.js",
+    "name": "models",
+    "src": "examples/traffic-light-jsx/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-DH3FZ_oU.js"
+    ]
+  },
+  "examples/traffic-light-jsx/models/traffic-light-model.ts?raw": {
+    "file": "assets/traffic-light-model-CsO5_iC3.js",
+    "name": "traffic-light-model",
+    "src": "examples/traffic-light-jsx/models/traffic-light-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_traffic-light-model-MjBNX68K.js"
+    ]
+  },
+  "examples/traffic-light-jsx/views/index.ts?raw": {
+    "file": "assets/views-CsxfyRoD.js",
+    "name": "views",
+    "src": "examples/traffic-light-jsx/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-B0ZqK-qC.js"
+    ]
+  },
+  "examples/traffic-light-jsx/views/light-view.tsx?raw": {
+    "file": "assets/light-view-Cg6LjiuE.js",
+    "name": "light-view",
+    "src": "examples/traffic-light-jsx/views/light-view.tsx?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_light-view-D-0QArG0.js"
+    ]
+  },
+  "examples/traffic-light-jsx/views/traffic-light-view.tsx?raw": {
+    "file": "assets/traffic-light-view-Dru_G6jV.js",
+    "name": "traffic-light-view",
+    "src": "examples/traffic-light-jsx/views/traffic-light-view.tsx?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_traffic-light-view-DQBW_iFg.js"
+    ]
+  },
+  "examples/traffic-light/example.ts": {
+    "file": "assets/example-BI8uU-ML.js",
+    "name": "example",
+    "src": "examples/traffic-light/example.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-DIISOtGV.js"
+    ]
+  },
+  "examples/traffic-light/example.ts?raw": {
+    "file": "assets/example-BfCi3XVb.js",
+    "name": "example",
+    "src": "examples/traffic-light/example.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_example-CJW1HG_5.js"
+    ]
+  },
+  "examples/traffic-light/main.ts?raw": {
+    "file": "assets/main-DeSeP9bL.js",
+    "name": "main",
+    "src": "examples/traffic-light/main.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-Dn6inU_Q.js"
+    ]
+  },
+  "examples/traffic-light/models/index.ts?raw": {
+    "file": "assets/models-DEOFWKm2.js",
+    "name": "models",
+    "src": "examples/traffic-light/models/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_models-58Bg4CNy.js"
+    ]
+  },
+  "examples/traffic-light/models/traffic-light-model.ts?raw": {
+    "file": "assets/traffic-light-model-D5pNhKfq.js",
+    "name": "traffic-light-model",
+    "src": "examples/traffic-light/models/traffic-light-model.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_traffic-light-model-CMPlh1IY.js"
+    ]
+  },
+  "examples/traffic-light/views/index.ts?raw": {
+    "file": "assets/views-CI0g9ytp.js",
+    "name": "views",
+    "src": "examples/traffic-light/views/index.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_views-D9eSiqRZ.js"
+    ]
+  },
+  "examples/traffic-light/views/traffic-light-view.ts?raw": {
+    "file": "assets/traffic-light-view-CQiCq7RW.js",
+    "name": "traffic-light-view",
+    "src": "examples/traffic-light/views/traffic-light-view.ts?raw",
+    "isDynamicEntry": true,
+    "imports": [
+      "_traffic-light-view-Cp7kfmGf.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-C_MLKxtG.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_playground-ByX2NOb4.js",
+      "_view-tick-api-DAlrDFkv.js",
+      "_reaction-Bfs79Xnn.js",
+      "_when-conditions-6KGbF6B_.js",
+      "_jsx-runtime-Cv3g_kzU.js",
+      "_list-Ble0l13-.js",
+      "_perfmon-view-CvuxVj36.js",
+      "_src-B1VN_dYR.js",
+      "_editor-BdOBNszF.js",
+      "_palettes-DHRVsLSX.js"
+    ],
+    "css": [
+      "assets/index-CfbH2tGL.css"
+    ],
+    "assets": [
+      "assets/language-worker-BEDKzNwh.js"
+    ]
+  },
+  "libraries/entries/audio90.ts": {
+    "file": "assets/library-audio90-DYCd_NZM.js",
+    "name": "library-audio90",
+    "src": "libraries/entries/audio90.ts",
+    "isEntry": true,
+    "imports": [
+      "_audio80-qmnkqF6A.js"
+    ],
+    "assets": [
+      "assets/audio90-processor-DlFzVFOK.js"
+    ]
+  },
+  "libraries/entries/gsap.ts": {
+    "file": "assets/library-gsap-DLHyXJrb.js",
+    "name": "library-gsap",
+    "src": "libraries/entries/gsap.ts",
+    "isEntry": true
+  },
+  "libraries/entries/mvtjs-html-jsx-runtime.ts": {
+    "file": "assets/library-mvtjs-html-jsx-runtime-BvPbJPJ0.js",
+    "name": "library-mvtjs-html-jsx-runtime",
+    "src": "libraries/entries/mvtjs-html-jsx-runtime.ts",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-Cv3g_kzU.js"
+    ]
+  },
+  "libraries/entries/mvtjs-html.ts": {
+    "file": "assets/library-mvtjs-html-Canf_cfF.js",
+    "name": "library-mvtjs-html",
+    "src": "libraries/entries/mvtjs-html.ts",
+    "isEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js",
+      "_advance-time-DdvgJp0x.js",
+      "_element-mixin-BrzGn-nE.js",
+      "_switch-Co_RXFsP.js",
+      "_jsx-runtime-Cv3g_kzU.js",
+      "_list-Ble0l13-.js",
+      "_perfmon-view-CvuxVj36.js",
+      "_src-B1VN_dYR.js"
+    ]
+  },
+  "libraries/entries/mvtjs-pixi-3d-jsx-runtime.ts": {
+    "file": "assets/library-mvtjs-pixi-3d-jsx-runtime-DnYDS9oX.js",
+    "name": "library-mvtjs-pixi-3d-jsx-runtime",
+    "src": "libraries/entries/mvtjs-pixi-3d-jsx-runtime.ts",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CBaKU1ov.js"
+    ]
+  },
+  "libraries/entries/mvtjs-pixi-3d.ts": {
+    "file": "assets/library-mvtjs-pixi-3d-BkpPs2IS.js",
+    "name": "library-mvtjs-pixi-3d",
+    "src": "libraries/entries/mvtjs-pixi-3d.ts",
+    "isEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js",
+      "_advance-time-DdvgJp0x.js",
+      "_list-DDaTDbzn.js",
+      "_switch-Co_RXFsP.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_EventSystem-CxE_5sgC.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_dist-CTPyg2bR.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_collectAttributes-Caz-1XRl.js",
+      "_ParticleContainer3D-CvtnnsY9.js",
+      "_jsx-runtime-CBaKU1ov.js"
+    ]
+  },
+  "libraries/entries/mvtjs-pixi-jsx-runtime.ts": {
+    "file": "assets/library-mvtjs-pixi-jsx-runtime-CjnfnF3w.js",
+    "name": "library-mvtjs-pixi-jsx-runtime",
+    "src": "libraries/entries/mvtjs-pixi-jsx-runtime.ts",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-Hc1afPzX.js"
+    ]
+  },
+  "libraries/entries/mvtjs-pixi.ts": {
+    "file": "assets/library-mvtjs-pixi-DXk6nptm.js",
+    "name": "library-mvtjs-pixi",
+    "src": "libraries/entries/mvtjs-pixi.ts",
+    "isEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js",
+      "_advance-time-DdvgJp0x.js",
+      "_list-DDaTDbzn.js",
+      "_switch-Co_RXFsP.js",
+      "_lib-BB3USMDj.js",
+      "_Assets-C1rJTnvj.js",
+      "_gpu-timer-BHtkuMnS.js",
+      "_jsx-runtime-Hc1afPzX.js",
+      "_src--kNDSjod.js"
+    ]
+  },
+  "libraries/entries/mvtjs-three-jsx-runtime.ts": {
+    "file": "assets/library-mvtjs-three-jsx-runtime-CrFzr-TC.js",
+    "name": "library-mvtjs-three-jsx-runtime",
+    "src": "libraries/entries/mvtjs-three-jsx-runtime.ts",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CLPuI3UL.js"
+    ]
+  },
+  "libraries/entries/mvtjs-three.ts": {
+    "file": "assets/library-mvtjs-three-DSuv2qKE.js",
+    "name": "library-mvtjs-three",
+    "src": "libraries/entries/mvtjs-three.ts",
+    "isEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js",
+      "_advance-time-DdvgJp0x.js",
+      "_list-DDaTDbzn.js",
+      "_switch-Co_RXFsP.js",
+      "_three.core-JA3UL7JN.js",
+      "_object3d-mixin-CPbby9wU.js",
+      "_jsx-runtime-CLPuI3UL.js",
+      "_src-C-fA3_fz.js"
+    ]
+  },
+  "libraries/entries/mvtjs-utils.ts": {
+    "file": "assets/library-mvtjs-utils-CKBbbVS_.js",
+    "name": "library-mvtjs-utils",
+    "src": "libraries/entries/mvtjs-utils.ts",
+    "isEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_tick-counter-Dk_CX4Xz.js",
+      "_advance-time-DdvgJp0x.js",
+      "_destroy-registry-DT8d0gkf.js",
+      "_estimate-frame-budget-ms-BsMStc77.js",
+      "_performance-history-BH5cRDsL.js",
+      "_performance-meter-CEjFePhO.js",
+      "_reaction-Bfs79Xnn.js",
+      "_when-conditions-6KGbF6B_.js"
+    ]
+  },
+  "libraries/entries/pixi-3d.ts": {
+    "file": "assets/library-pixi-3d-DimVsKEj.js",
+    "name": "library-pixi-3d",
+    "src": "libraries/entries/pixi-3d.ts",
+    "isEntry": true,
+    "imports": [
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_CubeTexture-CSLRQbVN.js",
+      "_dist-CTPyg2bR.js",
+      "_toneMappingBits-CwUj-GZt.js",
+      "_CullResults-LN48El7N.js",
+      "_emptyBufferResource-DaCu_6QG.js",
+      "_View3DGlobalData-D-kNqaVn.js",
+      "_generateGroupMap-Spw48JVF.js",
+      "_collectAttributes-Caz-1XRl.js",
+      "_ParticleContainer3D-CvtnnsY9.js"
+    ]
+  },
+  "libraries/entries/pixi-js.ts": {
+    "file": "assets/library-pixi-js-DuqS0tMk.js",
+    "name": "library-pixi-js",
+    "src": "libraries/entries/pixi-js.ts",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-CbXtAM7H.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_init-lxKJYqpY.js",
+      "_canvasUtils-BVSfkzet.js",
+      "_Cache-w3bW1tQt.js",
+      "_FederatedEventTarget-Drq2mCaq.js",
+      "_EventSystem-CxE_5sgC.js",
+      "_isMobile-CDZeHBYg.js",
+      "_RenderTargetSystem-CoBXTmhc.js",
+      "_GraphicsContext-8HA1HwpX.js",
+      "_Application-D_X3Tm65.js",
+      "_Assets-C1rJTnvj.js",
+      "_checkExtension-DiQlbGDf.js",
+      "_GCManagedHash-CT7B3ePi.js",
+      "_getTextureBatchBindGroup-DXKSMZLb.js",
+      "_CompressedSource-Bd_R6S4y.js",
+      "_FilterSystem-wkqO2kse.js",
+      "_getPo2TextureFromSource-YXhVb2zS.js",
+      "_CanvasRenderer-cA48iVI4.js",
+      "_NineSliceSprite-T7DeprZ9.js",
+      "_getTexelRangeRects-DFZEYX7C.js",
+      "_BitmapFont-oLLugKSY.js",
+      "_WebGLRenderer-CeiNeST0.js",
+      "_WebGPURenderer-B4ZMD4Nd.js",
+      "_CubeTexture-CSLRQbVN.js",
+      "_createIndicesForQuads-Cb_DzEFy.js"
+    ]
+  },
+  "libraries/entries/playground.ts": {
+    "file": "assets/library-playground-DU_3QfIs.js",
+    "name": "library-playground",
+    "src": "libraries/entries/playground.ts",
+    "isEntry": true
+  },
+  "libraries/entries/sandbox-runner.ts": {
+    "file": "assets/library-sandbox-runner-DQ7UbjMA.js",
+    "name": "library-sandbox-runner",
+    "src": "libraries/entries/sandbox-runner.ts",
+    "isEntry": true,
+    "imports": [
+      "_performance-meter-CEjFePhO.js",
+      "_preload-helper-tZzZua0T.js",
+      "_audio80-qmnkqF6A.js"
+    ],
+    "dynamicImports": [
+      "src/sandbox/pixi-host.ts",
+      "src/sandbox/html-host.ts",
+      "src/sandbox/three-host.ts"
+    ]
+  },
+  "libraries/entries/three.ts": {
+    "file": "assets/library-three-CuN-h-Du.js",
+    "name": "library-three",
+    "src": "libraries/entries/three.ts",
+    "isEntry": true,
+    "imports": [
+      "_three.core-JA3UL7JN.js",
+      "_three.module-B8732qmZ.js"
+    ]
+  },
+  "src/editor/index.ts": {
+    "file": "assets/editor-C5WQCFkd.js",
+    "name": "editor",
+    "src": "src/editor/index.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_editor-BdOBNszF.js",
+      "_palettes-DHRVsLSX.js"
+    ]
+  },
+  "src/sandbox/html-host.ts": {
+    "file": "assets/html-host-vIVkuplX.js",
+    "name": "html-host",
+    "src": "src/sandbox/html-host.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_src-B1VN_dYR.js"
+    ]
+  },
+  "src/sandbox/pixi-host.ts": {
+    "file": "assets/pixi-host-DuNtG96I.js",
+    "name": "pixi-host",
+    "src": "src/sandbox/pixi-host.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_CanvasPool-wlhS9d2C.js",
+      "_lib-BB3USMDj.js",
+      "_Filter-Dq7JuSJs.js",
+      "_Application-D_X3Tm65.js",
+      "_gpu-timer-BHtkuMnS.js",
+      "_src--kNDSjod.js",
+      "_fit-to-window-B0avWw9Q.js"
+    ]
+  },
+  "src/sandbox/three-host.ts": {
+    "file": "assets/three-host-DU1QBFTn.js",
+    "name": "three-host",
+    "src": "src/sandbox/three-host.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_view-tick-api-DAlrDFkv.js",
+      "_three.core-JA3UL7JN.js",
+      "_three.module-B8732qmZ.js",
+      "_src-C-fA3_fz.js",
+      "_fit-to-window-B0avWw9Q.js"
+    ]
+  }
+}

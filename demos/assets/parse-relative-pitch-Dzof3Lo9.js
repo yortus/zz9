@@ -1,0 +1,1 @@
+import{a as e}from"./note-driver-Bljr-1Xj.js";function t(t,n){let r=e(t,n);if(r===void 0)throw Error(`${n}: '${t}' is not a note (write C-4, F#5)`);return r}function n(e){return r.test(e)?Number(e):void 0}var r=/^[+-]\d{1,2}$/;export{t as n,n as t};

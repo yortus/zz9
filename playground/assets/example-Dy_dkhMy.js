@@ -1,0 +1,1 @@
+var e={name:`One Model, Three Views`,description:`The bouncing ball, drawn twice by the same view at two sizes, with a third view that shows its height as a number. The model is unchanged, and every view agrees.`,stillMs:700};export{e as example};

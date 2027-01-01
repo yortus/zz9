@@ -1,0 +1,1 @@
+var e={pulseWidth:0,volume:1,arpeggio:2,vibratoDepth:3,vibratoRate:4,slide:5,glide:6},t={mode:0,cutoffHz:1,resonance:2,drive:3},n={timeMs:0,feedback:1,level:2};export{t as n,e as r,n as t};

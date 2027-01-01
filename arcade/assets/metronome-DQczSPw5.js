@@ -1,0 +1,1 @@
+function e(){let e=0,t=0,n=0,r=!1;return{get count(){return e},get periodMs(){return t},set periodMs(e){t=e>0?e:0},update(i){if(!(t>0)){r=!1;return}if(!r){r=!0,e++,n=0;return}for(i>0&&Number.isFinite(i)&&(n+=i);n>=t;)n-=t,e++}}}export{e as t};

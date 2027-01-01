@@ -1,0 +1,1 @@
+function e(e,t,n){e.style.position=`absolute`,e.style.left=`50%`,e.style.top=`50%`,e.style.transform=`translate(-50%, -50%)`,r(),window.addEventListener(`resize`,r);function r(){let r=Math.min(window.innerWidth/t,window.innerHeight/n);e.style.width=`${Math.floor(t*r)}px`,e.style.height=`${Math.floor(n*r)}px`}}var t=1710638;export{e as n,t};

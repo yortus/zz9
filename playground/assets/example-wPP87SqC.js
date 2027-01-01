@@ -1,0 +1,1 @@
+var e={name:`Keyboard Sprite`,description:`A triangle controlled by arrow keys. Supports diagonal movement. Shows keyboard input, domain coordinates, and pixel transforms.`};export{e as t};

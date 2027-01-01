@@ -1,0 +1,1 @@
+import{Z as e}from"./CanvasPool-wlhS9d2C.js";var t=class extends e{constructor(e){super({...e,mipLevelCount:e.resource.length}),this.uploadMethodId=`compressed`}};export{t};

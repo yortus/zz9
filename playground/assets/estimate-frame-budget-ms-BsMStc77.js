@@ -1,0 +1,1 @@
+function e(e){if(e===void 0)return t;let r=0;for(let t=0;t<e.historyLength;t++){let n=e.historyAt(`fps`,t);n>r&&(r=n)}if(r===0)return t;let i=n[0];for(let e=1;e<n.length;e++)Math.abs(n[e]-r)<Math.abs(i-r)&&(i=n[e]);return 1e3/i}var t=1e3/60,n=[30,48,50,60,72,75,90,100,120,144,165,175,240,360];export{e as t};

@@ -1,0 +1,1 @@
+function e({random:e,blinkMs:r}){let i=e.between(t,n);return{get closed(){return i>=0?0:Math.sin(Math.min(1,-i/r)*Math.PI)**2},update(a){i-=a,i<=-r&&(i=e.between(t,n))}}}var t=1800,n=6e3;export{e as t};

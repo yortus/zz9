@@ -1,0 +1,1 @@
+function e(e){let t=e.seed|0;return t=Math.imul(t^t>>>16,2246822507),t=Math.imul(t^t>>>13,3266489909),t=t^t>>>16||2654435769,{next:n,between:(e,t)=>e+n()*(t-e),nextIndex:e=>Math.floor(n()*e),get state(){return t>>>0},set state(e){t=e|0||2654435769}};function n(){return t^=t<<13,t^=t>>>17,t^=t<<5,(t>>>0)/4294967296}}export{e as t};

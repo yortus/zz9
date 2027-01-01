@@ -1,0 +1,1 @@
+var e={name:`Countdown Timer`,description:`Counts down from 10 seconds with a progress bar. Shows time-based transitions and progress calculation.`};export{e as t};

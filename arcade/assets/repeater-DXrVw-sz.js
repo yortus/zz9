@@ -1,0 +1,1 @@
+import{t as e}from"./metronome-DQczSPw5.js";function t(t){let{periodMs:n,onRepeat:r}=t,i=e(),a=0;return{update(e){for(i.periodMs=n(),i.update(e);a<i.count;)a++,r()}}}export{t};

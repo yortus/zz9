@@ -1,0 +1,1 @@
+import{t as e}from"./example-BvOijASx.js";export{e as example};

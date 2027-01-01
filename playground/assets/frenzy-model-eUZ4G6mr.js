@@ -1,0 +1,1 @@
+import{t as e}from"./frenzy-model-U9EnDI7q.js";export{e as default};

@@ -1,0 +1,1 @@
+var e=[{kind:`hex`,prefix:`v`,digits:1,field:3,name:`volumes`},{kind:`hex`,prefix:`a`,digits:2,field:4,name:`arpeggios`},{kind:`hex`,prefix:`~`,digits:2,field:5,name:`vibratos`,bare:38},{kind:`flag`,token:`>`,field:6,name:`glides`},{kind:`slide`,name:`slides`},{kind:`hex`,prefix:`p`,digits:1,field:8,name:`pulse widths`}];export{e as t};

@@ -1,0 +1,1 @@
+var e={name:`A Banner in Phases`,description:`A banner that slides in, stays, and slides out, with a readout of what its model gives the view: one phase, and one progress through that phase.`,stillMs:150};export{e as example};

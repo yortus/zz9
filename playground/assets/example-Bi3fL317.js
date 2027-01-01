@@ -1,0 +1,1 @@
+import{t as e}from"./example-wPP87SqC.js";export{e as example};

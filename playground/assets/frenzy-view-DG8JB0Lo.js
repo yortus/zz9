@@ -1,0 +1,1 @@
+import{t as e}from"./frenzy-view-6_A7Sq8-.js";export{e as default};

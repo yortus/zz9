@@ -1,0 +1,1 @@
+var e={name:`A Cat in Tiles`,description:`A cat that explores a maze. Its model gives its place as a row and a column, in tiles, with a fraction between two tiles, and the views turn tiles into pixels.`,stillMs:1300};export{e as example};

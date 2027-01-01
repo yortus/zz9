@@ -1,0 +1,1 @@
+var e={paper:15919573,paperLine:14734262,ink:2960181,faintInk:10129791,brass:13672515,darkBrass:10252838,paleBrass:15518332,steel:9148325,paleSteel:13029078,darkSteel:5661040,red:12863279,blue:3108751};export{e as t};

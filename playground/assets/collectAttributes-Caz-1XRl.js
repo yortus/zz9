@@ -1,0 +1,1 @@
+import{G as e}from"./CanvasPool-wlhS9d2C.js";import"./lib-BB3USMDj.js";function t(t,n,r){e(`[collectAttributes] Attribute "${t}" redefined with different format: "${r}" → "${n}". Keeping original.`)}function n(e){let n=Object.create(null);for(let r of e)if(r.attributes)for(let[e,i]of Object.entries(r.attributes))e in n?n[e]!==i&&t(e,i,n[e]):n[e]=i;return n}export{n as t};

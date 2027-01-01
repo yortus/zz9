@@ -1,0 +1,1 @@
+:where(.perfmon-float){z-index:9998;width:240px;top:8px;right:8px}.perfmon-float{position:fixed}.perfmon-float .mvt-perfmon{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}.perfmon-float.is-dragging .mvt-perfmon{cursor:grabbing}.perfmon-float .mvt-perfmon-info-body{cursor:auto;touch-action:pan-y}.perfmon-float.is-moved{right:auto}

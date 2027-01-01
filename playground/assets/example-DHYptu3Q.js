@@ -1,0 +1,1 @@
+var e={name:`Analogue Clock`,description:`An analogue clock with hour, minute, and second hands. Shows domain-level coordinates (time) converted to pixels in the view.`};export{e as t};

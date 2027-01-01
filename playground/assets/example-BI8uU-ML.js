@@ -1,0 +1,1 @@
+import{t as e}from"./example-DIISOtGV.js";export{e as example};

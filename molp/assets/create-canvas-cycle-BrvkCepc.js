@@ -1,0 +1,1 @@
+function e({paintSeconds:e,restSeconds:n,startProgress:r=.35,onBlank:i}){let a=r,o=1,s=0,c=!1;return{get progress(){return a},get strength(){return o},startNew(){c=!0},update(r){let l=r/1e3;if(c){if(o=Math.max(0,o-l/t),o>0)return;c=!1,o=1,a=0,s=0,i();return}a=Math.min(1,a+l/e),!(a<1)&&(s+=l,s>=n&&(c=!0))}}}var t=1.2;export{e as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./list-Bt0r-8FT.js";import{r as t}from"./jsx-runtime-DqKInOqL.js";var n=e({target:t});export{n as t};

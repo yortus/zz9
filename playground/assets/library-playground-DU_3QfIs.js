@@ -1,0 +1,1 @@
+function e(e){return{...e,renderer:`pixi`}}function t(e){return{...e,renderer:`html`}}function n(e){return{...e,renderer:`three`}}export{t as defineHtmlProject,e as definePixiProject,n as defineThreeProject};

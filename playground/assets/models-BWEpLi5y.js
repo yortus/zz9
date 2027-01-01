@@ -1,0 +1,2 @@
+var e=`export { createShipModel, type Bullet, type ShipModel, type ShipModelOptions, type ShipPhase } from './ship-model';
+`;export{e as default};

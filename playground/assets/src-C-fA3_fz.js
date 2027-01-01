@@ -1,0 +1,1 @@
+import"./object3d-mixin-CPbby9wU.js";

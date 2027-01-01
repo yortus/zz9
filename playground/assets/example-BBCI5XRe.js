@@ -1,0 +1,1 @@
+var e={name:`The Untangled Ball`,description:`A ball that bounces and flashes, with its jobs apart: a model decides where it is, a view draws it and times the flash, and a second view shows its height. Pause and step it to see the flash keep the game's time.`,stillMs:520};export{e as example};

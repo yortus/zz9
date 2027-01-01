@@ -1,0 +1,1 @@
+var e={name:`A First Game`,description:`A ball that falls and bounces, in three parts: a model of its physics in world units, a view that draws it, and the loop, which the playground runs for you.`,stillMs:700};export{e as example};

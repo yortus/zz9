@@ -1,0 +1,1 @@
+function e(e){let t=r.exec(e);if(t===null)return;let n=i[t[1]]+ +(t[2]===`#`);return 12*(Number(t[3])+1)+n}function t(e){return e>=0&&e<=127}var n=Math.LN2/12,r=/^([A-G])([-#])(\d)$/,i={C:0,D:2,E:4,F:5,G:7,A:9,B:11};export{t as n,e as r,n as t};

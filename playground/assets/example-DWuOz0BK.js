@@ -1,0 +1,1 @@
+var e={name:`Ship with a Shield (JSX)`,description:`A ship whose shield shows while the model says it is shielded. The view is written in JSX, so the shield follows a getter every frame, and it turns round the ship as presentation state. Click to raise the shield again.`,stillMs:1e3};export{e as example};
